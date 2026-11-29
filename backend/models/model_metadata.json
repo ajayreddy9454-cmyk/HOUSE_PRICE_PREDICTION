@@ -1,0 +1,306 @@
+{
+  "selected_model": "Gradient Boosting Regressor",
+  "available_algorithms": [
+    "Linear Regression",
+    "Random Forest Regressor",
+    "Gradient Boosting Regressor"
+  ],
+  "metrics": {
+    "Linear Regression": {
+      "mae": 154304.27,
+      "mse": 58249731259.92,
+      "rmse": 241349.81,
+      "r2": 0.973
+    },
+    "Random Forest Regressor": {
+      "mae": 153859.73,
+      "mse": 41438355732.9,
+      "rmse": 203564.13,
+      "r2": 0.9808
+    },
+    "Gradient Boosting Regressor": {
+      "mae": 141027.87,
+      "mse": 30581712588.24,
+      "rmse": 174876.28,
+      "r2": 0.9858
+    }
+  },
+  "actual_vs_predicted": [
+    {
+      "actual": 4582000.0,
+      "predicted": 4669679.33
+    },
+    {
+      "actual": 881000.0,
+      "predicted": 900964.5
+    },
+    {
+      "actual": 2105000.0,
+      "predicted": 2075347.77
+    },
+    {
+      "actual": 2677000.0,
+      "predicted": 2504674.29
+    },
+    {
+      "actual": 1786000.0,
+      "predicted": 1786819.59
+    },
+    {
+      "actual": 3463000.0,
+      "predicted": 3418004.61
+    },
+    {
+      "actual": 4455000.0,
+      "predicted": 4721518.79
+    },
+    {
+      "actual": 2362000.0,
+      "predicted": 2242707.09
+    },
+    {
+      "actual": 3098000.0,
+      "predicted": 3128145.9
+    },
+    {
+      "actual": 3738000.0,
+      "predicted": 3920163.91
+    },
+    {
+      "actual": 3333000.0,
+      "predicted": 3636102.2
+    },
+    {
+      "actual": 1399000.0,
+      "predicted": 1292107.91
+    },
+    {
+      "actual": 2216000.0,
+      "predicted": 2237494.88
+    },
+    {
+      "actual": 1468000.0,
+      "predicted": 1575747.99
+    },
+    {
+      "actual": 3699000.0,
+      "predicted": 3879586.63
+    },
+    {
+      "actual": 1141000.0,
+      "predicted": 1201014.0
+    },
+    {
+      "actual": 4739000.0,
+      "predicted": 4510435.52
+    },
+    {
+      "actual": 3866000.0,
+      "predicted": 3715991.76
+    },
+    {
+      "actual": 3262000.0,
+      "predicted": 3076109.06
+    },
+    {
+      "actual": 3405000.0,
+      "predicted": 3560731.96
+    },
+    {
+      "actual": 3780000.0,
+      "predicted": 3680841.02
+    },
+    {
+      "actual": 603000.0,
+      "predicted": 882960.1
+    },
+    {
+      "actual": 1489000.0,
+      "predicted": 1446190.41
+    },
+    {
+      "actual": 5555000.0,
+      "predicted": 5434078.26
+    },
+    {
+      "actual": 3333000.0,
+      "predicted": 3280682.46
+    },
+    {
+      "actual": 4525000.0,
+      "predicted": 4726737.55
+    },
+    {
+      "actual": 5491000.0,
+      "predicted": 5609953.86
+    },
+    {
+      "actual": 531000.0,
+      "predicted": 585948.94
+    },
+    {
+      "actual": 2395000.0,
+      "predicted": 2306419.01
+    },
+    {
+      "actual": 1913000.0,
+      "predicted": 2069596.13
+    },
+    {
+      "actual": 1177000.0,
+      "predicted": 1131197.1
+    },
+    {
+      "actual": 1292000.0,
+      "predicted": 1243157.36
+    },
+    {
+      "actual": 1039000.0,
+      "predicted": 1008775.34
+    },
+    {
+      "actual": 4373000.0,
+      "predicted": 4508108.35
+    },
+    {
+      "actual": 4090000.0,
+      "predicted": 3911959.57
+    },
+    {
+      "actual": 6022000.0,
+      "predicted": 5818247.42
+    },
+    {
+      "actual": 1157000.0,
+      "predicted": 1023847.41
+    },
+    {
+      "actual": 5283000.0,
+      "predicted": 5385994.48
+    },
+    {
+      "actual": 5014000.0,
+      "predicted": 5118447.69
+    },
+    {
+      "actual": 6256000.0,
+      "predicted": 6638663.61
+    },
+    {
+      "actual": 3597000.0,
+      "predicted": 3319964.31
+    },
+    {
+      "actual": 1773000.0,
+      "predicted": 1597977.49
+    },
+    {
+      "actual": 4860000.0,
+      "predicted": 4943577.15
+    },
+    {
+      "actual": 1269000.0,
+      "predicted": 1220310.78
+    },
+    {
+      "actual": 2398000.0,
+      "predicted": 2201933.85
+    },
+    {
+      "actual": 2005000.0,
+      "predicted": 1916451.93
+    },
+    {
+      "actual": 3165000.0,
+      "predicted": 3196438.66
+    },
+    {
+      "actual": 1828000.0,
+      "predicted": 1884844.73
+    },
+    {
+      "actual": 2684000.0,
+      "predicted": 2525695.19
+    },
+    {
+      "actual": 1543000.0,
+      "predicted": 1413176.01
+    },
+    {
+      "actual": 1438000.0,
+      "predicted": 1436325.0
+    },
+    {
+      "actual": 1749000.0,
+      "predicted": 1644037.42
+    },
+    {
+      "actual": 1262000.0,
+      "predicted": 1365430.05
+    },
+    {
+      "actual": 1867000.0,
+      "predicted": 1774956.5
+    },
+    {
+      "actual": 3059000.0,
+      "predicted": 2855119.39
+    },
+    {
+      "actual": 5006000.0,
+      "predicted": 5393014.4
+    },
+    {
+      "actual": 3312000.0,
+      "predicted": 3419138.31
+    },
+    {
+      "actual": 1639000.0,
+      "predicted": 1601224.95
+    },
+    {
+      "actual": 5374000.0,
+      "predicted": 4968741.12
+    },
+    {
+      "actual": 841000.0,
+      "predicted": 796202.34
+    }
+  ],
+  "dataset_info": {
+    "source": "Synthetic Employee Salary Dataset (Development Sample)",
+    "is_synthetic": true,
+    "license": "MIT / Project Development Sample",
+    "total_records": 1225,
+    "cleaned_records": 1182,
+    "duplicates_removed": 25,
+    "invalid_salaries_removed": 18,
+    "missing_values_before": {
+      "experience": 18,
+      "job_role": 0,
+      "education": 15,
+      "skills": 0,
+      "skill_count": 0,
+      "employment_type": 12,
+      "previous_salary": 38,
+      "salary": 0
+    },
+    "columns": [
+      "experience",
+      "job_role",
+      "education",
+      "skills",
+      "skill_count",
+      "employment_type",
+      "previous_salary",
+      "salary"
+    ],
+    "salary_min_inr": 434000.0,
+    "salary_max_inr": 7326000.0,
+    "salary_mean_inr": 3134287.65,
+    "salary_median_inr": 3008500.0
+  },
+  "train_samples": 945,
+  "test_samples": 237,
+  "trained_at": "2026-11-29T06:37:28.907162+00:00"
+}

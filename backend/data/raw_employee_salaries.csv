@@ -1,0 +1,1226 @@
+experience,job_role,education,skills,skill_count,employment_type,previous_salary,salary
+17.0,Software Engineer,Master's,"FastAPI, Python, SQL, TensorFlow",4,Contract,4737000.0,5312000.0
+9.7,DevOps Engineer,Master's,"FastAPI, TensorFlow",2,Full-time,2823000.0,3089000.0
+18.9,Data Analyst,Bachelor's,"Machine Learning, TensorFlow",2,Full-time,3825000.0,4557000.0
+15.3,DevOps Engineer,Master's,"AWS, Data Analysis, Kubernetes, Machine Learning",4,Contract,3956000.0,5058000.0
+2.1,Frontend Developer,Master's,"AWS, React",2,Full-time,963000.0,1138000.0
+21.5,Cloud Architect,Master's,"Docker, Machine Learning, Python, TypeScript",4,Contract,5218000.0,7009000.0
+16.7,Frontend Developer,High School,"FastAPI, React",2,Full-time,2711000.0,3166000.0
+17.3,Data Analyst,Bachelor's,"Python, React, SQL",3,Full-time,3503000.0,3976000.0
+2.8,Backend Developer,Bachelor's,"Kubernetes, Machine Learning, SQL",3,Full-time,1183000.0,1339000.0
+9.9,Software Engineer,Bachelor's,"Docker, SQL, TensorFlow, TypeScript",4,Contract,2244000.0,2910000.0
+8.2,DevOps Engineer,Bachelor's,"Docker, Java, Python, TensorFlow",4,Full-time,1946000.0,2447000.0
+20.4,Software Engineer,Bachelor's,"Docker, Python, SQL, TypeScript",4,Remote,3988000.0,4898000.0
+14.2,QA Engineer,Master's,"Data Analysis, Docker, Java",3,Contract,3205000.0,4308000.0
+18.1,Product Manager,Bachelor's,"AWS, Docker, Java, SQL, TypeScript",5,,2304000.0,2672000.0
+9.8,Frontend Developer,Master's,"Python, React, TensorFlow",3,Full-time,2206000.0,2917000.0
+5.0,Backend Developer,Bachelor's,"Data Analysis, Machine Learning, React, TypeScript",4,Part-time,936000.0,1023000.0
+12.2,Product Manager,Master's,"Docker, FastAPI, Python",3,Remote,3055000.0,4050000.0
+1.4,Machine Learning Engineer,Bachelor's,"AWS, Docker, FastAPI, Python, TypeScript",5,Full-time,1304000.0,1448000.0
+,Machine Learning Engineer,Bachelor's,"AWS, Data Analysis, Java, React",4,Full-time,3886000.0,4630000.0
+13.9,Backend Developer,Master's,"AWS, Docker, FastAPI, React",4,Full-time,3487000.0,4064000.0
+16.7,Machine Learning Engineer,PhD,"Java, TensorFlow",2,Full-time,5008000.0,5615000.0
+7.8,Data Analyst,Bachelor's,"AWS, Kubernetes, SQL",3,Contract,1960000.0,2360000.0
+21.4,Data Scientist,Bachelor's,"FastAPI, Machine Learning",2,Full-time,4293000.0,5169000.0
+19.6,Cloud Architect,Master's,"FastAPI, Kubernetes, React, TypeScript",4,Full-time,4847000.0,6022000.0
+17.1,Frontend Developer,Master's,"Data Analysis, Python, React, SQL, TensorFlow",5,Full-time,4207000.0,4757000.0
+4.3,DevOps Engineer,High School,"FastAPI, Kubernetes, Machine Learning, SQL, TensorFlow",5,Full-time,1171000.0,1572000.0
+10.3,Data Scientist,Bachelor's,"Python, React",2,Full-time,2201000.0,2816000.0
+1.0,Frontend Developer,Bachelor's,"Kubernetes, Python",2,Remote,787000.0,959000.0
+3.4,Data Analyst,PhD,"AWS, Data Analysis, FastAPI, Machine Learning",4,Full-time,1573000.0,1776000.0
+15.0,Machine Learning Engineer,Bachelor's,"AWS, Docker, Java, Kubernetes, Machine Learning",5,Full-time,3147000.0,4080000.0
+16.4,Data Scientist,Bachelor's,"Data Analysis, Python, React",3,Contract,3708000.0,4419000.0
+21.3,DevOps Engineer,PhD,"AWS, Docker, SQL",3,Full-time,5990000.0,6724000.0
+7.2,Data Scientist,Bachelor's,"Java, Python",2,Full-time,1616000.0,2151000.0
+8.2,Frontend Developer,Bachelor's,"Java, Kubernetes, Machine Learning, TensorFlow, TypeScript",5,Full-time,2172000.0,2504000.0
+10.3,Backend Developer,Bachelor's,"Kubernetes, TensorFlow, TypeScript",3,Remote,2701000.0,2976000.0
+4.2,DevOps Engineer,Bachelor's,"Docker, Java, Kubernetes, React, TensorFlow",5,Part-time,956000.0,1063000.0
+2.9,Product Manager,High School,"Docker, Python, React, SQL, TensorFlow",5,Full-time,1235000.0,1479000.0
+10.5,Product Manager,Bachelor's,"FastAPI, TypeScript",2,Full-time,2670000.0,2952000.0
+5.0,Cloud Architect,Master's,"FastAPI, Python, React, TensorFlow",4,Full-time,1804000.0,2434000.0
+14.7,Software Engineer,Master's,"FastAPI, Machine Learning, Python, TypeScript",4,Full-time,3772000.0,95000000.0
+9.6,Frontend Developer,High School,"Data Analysis, Python, SQL, TensorFlow",4,Full-time,1739000.0,2051000.0
+18.3,Software Engineer,Bachelor's,"Java, Machine Learning",2,Remote,3530000.0,4467000.0
+15.4,Software Engineer,Bachelor's,"FastAPI, Kubernetes, TypeScript",3,Contract,3207000.0,4094000.0
+6.9,Machine Learning Engineer,PhD,"AWS, FastAPI, Java, Kubernetes",4,Full-time,2854000.0,3189000.0
+18.3,DevOps Engineer,Bachelor's,"Docker, Kubernetes, Python, TypeScript",4,Contract,4102000.0,4911000.0
+,Cloud Architect,Master's,"AWS, Data Analysis, Docker, FastAPI, React",5,Remote,5280000.0,5784000.0
+8.5,Data Analyst,Bachelor's,"AWS, Java, Kubernetes, TensorFlow, TypeScript",5,Full-time,2053000.0,2441000.0
+6.3,Product Manager,Master's,"AWS, Data Analysis, TensorFlow",3,Full-time,2013000.0,2616000.0
+15.0,Data Analyst,Bachelor's,"FastAPI, Python, React, TypeScript",4,Remote,2808000.0,3699000.0
+3.1,Data Scientist,Master's,"SQL, TypeScript",2,Full-time,1161000.0,1441000.0
+4.4,Cloud Architect,,"Docker, SQL",2,Remote,1634000.0,2005000.0
+0.2,Cloud Architect,Master's,"Data Analysis, Kubernetes, Machine Learning, SQL",4,Full-time,,1568000.0
+17.3,Software Engineer,Bachelor's,"Docker, FastAPI, Kubernetes, Machine Learning, TensorFlow",5,Full-time,3729000.0,4200000.0
+14.6,Backend Developer,,"Docker, Kubernetes, Machine Learning, SQL",4,Contract,4090000.0,4676000.0
+15.5,Cloud Architect,Master's,"Kubernetes, React, SQL, TensorFlow",4,Full-time,4308000.0,5035000.0
+17.2,Backend Developer,PhD,"Java, React",2,Full-time,4167000.0,5374000.0
+10.1,Cloud Architect,Bachelor's,"AWS, SQL, TensorFlow, TypeScript",4,Full-time,2841000.0,3254000.0
+12.5,QA Engineer,Bachelor's,"Data Analysis, Java, Kubernetes, TensorFlow",4,Full-time,2498000.0,3286000.0
+3.1,Backend Developer,Bachelor's,"Docker, Java, React, TensorFlow, TypeScript",5,Full-time,1183000.0,1556000.0
+2.5,Software Engineer,Bachelor's,"AWS, Data Analysis, Python, React, SQL",5,Full-time,999000.0,1292000.0
+14.7,Frontend Developer,Bachelor's,"Kubernetes, Machine Learning, TensorFlow, TypeScript",4,Full-time,2950000.0,3704000.0
+10.4,Machine Learning Engineer,PhD,"Data Analysis, Java, Python",3,Full-time,3180000.0,3967000.0
+12.4,Backend Developer,PhD,"Docker, Java, Machine Learning, SQL",4,Full-time,3679000.0,4208000.0
+16.8,DevOps Engineer,Bachelor's,"Docker, Machine Learning, React",3,Remote,3727000.0,4265000.0
+14.0,Backend Developer,Master's,"Machine Learning, React",2,Full-time,3531000.0,4156000.0
+12.2,Data Scientist,Master's,"Data Analysis, Kubernetes, Machine Learning, TensorFlow, TypeScript",5,Full-time,3621000.0,4097000.0
+12.3,Frontend Developer,PhD,"Java, Kubernetes",2,Full-time,3417000.0,3872000.0
+6.7,Product Manager,Bachelor's,"Machine Learning, React, TypeScript",3,Full-time,1947000.0,2259000.0
+0.7,Software Engineer,Bachelor's,"Python, React, TypeScript",3,Contract,,820000.0
+9.6,Machine Learning Engineer,Master's,"Docker, FastAPI, SQL, TensorFlow",4,Full-time,2956000.0,3294000.0
+4.7,Cloud Architect,Bachelor's,"AWS, Java, React",3,Full-time,1711000.0,2183000.0
+9.0,Software Engineer,Bachelor's,"Java, Kubernetes",2,Remote,2106000.0,2684000.0
+18.8,Backend Developer,PhD,"Data Analysis, Docker, React, TensorFlow",4,Contract,5206000.0,6457000.0
+5.1,Machine Learning Engineer,PhD,"FastAPI, Java, React, SQL",4,Part-time,1181000.0,1437000.0
+1.3,Data Scientist,Master's,"AWS, Java, React, TypeScript",4,Remote,1270000.0,1438000.0
+6.2,Backend Developer,Master's,"Data Analysis, FastAPI, SQL, TensorFlow",4,Remote,2191000.0,2408000.0
+6.5,DevOps Engineer,Bachelor's,"Data Analysis, FastAPI, Machine Learning, SQL, TensorFlow",5,Full-time,1748000.0,2153000.0
+14.6,Data Scientist,Bachelor's,"Python, TypeScript",2,Full-time,2979000.0,3570000.0
+12.3,Software Engineer,Bachelor's,"AWS, Data Analysis",2,Full-time,2404000.0,3055000.0
+17.2,Data Scientist,Bachelor's,"AWS, Docker, SQL, TensorFlow, TypeScript",5,Full-time,3488000.0,4540000.0
+14.6,Product Manager,Bachelor's,"AWS, FastAPI, Java, Machine Learning, TensorFlow",5,Full-time,3335000.0,4142000.0
+8.9,Cloud Architect,Master's,"Kubernetes, SQL",2,Full-time,2428000.0,3280000.0
+17.9,Data Scientist,Bachelor's,"AWS, Docker, FastAPI, Kubernetes, TensorFlow",5,Part-time,2296000.0,2852000.0
+3.7,Frontend Developer,Master's,"Machine Learning, Python",2,Contract,1403000.0,1713000.0
+0.5,Frontend Developer,Bachelor's,"AWS, FastAPI, Machine Learning, Python, React",5,Contract,,959000.0
+,Frontend Developer,Bachelor's,"AWS, Data Analysis, Java, Kubernetes",4,Full-time,965000.0,1156000.0
+15.9,Machine Learning Engineer,Bachelor's,"AWS, React, TensorFlow",3,Full-time,3750000.0,4181000.0
+10.2,Software Engineer,Bachelor's,"Data Analysis, React, SQL",3,Full-time,2018000.0,2677000.0
+3.5,DevOps Engineer,Master's,"AWS, Data Analysis, FastAPI, SQL, TensorFlow",5,Full-time,1631000.0,1899000.0
+11.0,Frontend Developer,Bachelor's,"Data Analysis, FastAPI, React, TensorFlow",4,Remote,2385000.0,2920000.0
+3.4,Frontend Developer,Bachelor's,"AWS, Docker, Python, TypeScript",4,Remote,1217000.0,1455000.0
+15.3,Machine Learning Engineer,Master's,"Data Analysis, Java, Python",3,Remote,3763000.0,4741000.0
+9.8,QA Engineer,Bachelor's,"Data Analysis, Docker, FastAPI, Java, Machine Learning",5,Remote,2167000.0,2522000.0
+8.4,Product Manager,High School,"Docker, FastAPI, Java, TensorFlow",4,Remote,1731000.0,2219000.0
+6.6,Backend Developer,Bachelor's,"Data Analysis, Docker",2,Full-time,1445000.0,1878000.0
+13.9,Machine Learning Engineer,Bachelor's,"AWS, Kubernetes, SQL, TypeScript",4,Full-time,3308000.0,3797000.0
+8.0,Cloud Architect,Master's,"Data Analysis, Docker, Kubernetes",3,Full-time,2377000.0,3159000.0
+1.9,Cloud Architect,Bachelor's,"Data Analysis, FastAPI, Machine Learning, TypeScript",4,Full-time,1407000.0,1647000.0
+2.6,Software Engineer,High School,"FastAPI, Machine Learning, Python",3,Full-time,946000.0,1095000.0
+21.2,QA Engineer,High School,"Docker, Python",2,Full-time,3319000.0,3812000.0
+20.0,Product Manager,Bachelor's,"Machine Learning, SQL, TensorFlow",3,Remote,4523000.0,5332000.0
+15.4,Software Engineer,High School,"AWS, Java, Python, React",4,Full-time,2754000.0,3194000.0
+5.8,Data Analyst,Master's,"Kubernetes, Machine Learning, Python, SQL, TypeScript",5,Remote,1760000.0,2350000.0
+21.3,Data Scientist,Bachelor's,"FastAPI, Java, Python, SQL, TypeScript",5,Contract,5061000.0,5605000.0
+17.1,Software Engineer,Master's,"Kubernetes, TypeScript",2,Full-time,4340000.0,4846000.0
+15.8,Data Scientist,Bachelor's,"AWS, FastAPI, Kubernetes, React",4,Part-time,1975000.0,2371000.0
+9.9,Backend Developer,Bachelor's,"AWS, Data Analysis, Java, Python, TypeScript",5,Full-time,2326000.0,2722000.0
+6.0,Product Manager,High School,"Data Analysis, Java, Kubernetes, TensorFlow, TypeScript",5,Full-time,1667000.0,2018000.0
+2.1,Backend Developer,Master's,"Data Analysis, Kubernetes, Python",3,Full-time,1129000.0,1393000.0
+19.9,Data Scientist,Master's,"AWS, Data Analysis, FastAPI, SQL, TensorFlow",5,Remote,4508000.0,6071000.0
+10.0,Data Scientist,High School,"FastAPI, TypeScript",2,Full-time,2069000.0,2254000.0
+4.5,Cloud Architect,Bachelor's,"FastAPI, SQL",2,Full-time,1569000.0,1967000.0
+6.7,QA Engineer,Master's,"AWS, Docker",2,Part-time,1071000.0,95000000.0
+12.7,Data Analyst,Bachelor's,"Data Analysis, Kubernetes, TypeScript",3,Part-time,1335000.0,1702000.0
+3.9,Data Scientist,Bachelor's,"Java, React, TensorFlow",3,Full-time,1510000.0,1764000.0
+18.8,Cloud Architect,Bachelor's,"FastAPI, Java, Kubernetes, SQL, TypeScript",5,Full-time,4559000.0,5006000.0
+16.7,Product Manager,Master's,"Data Analysis, TensorFlow",2,Full-time,3933000.0,5164000.0
+15.8,DevOps Engineer,Master's,"AWS, Java, Kubernetes, Machine Learning, SQL",5,Part-time,2112000.0,2716000.0
+9.5,Data Scientist,Bachelor's,"AWS, Data Analysis, FastAPI, Machine Learning",4,Full-time,2404000.0,2902000.0
+13.8,QA Engineer,PhD,"AWS, Data Analysis, Java, SQL, TypeScript",5,Full-time,3516000.0,4306000.0
+12.9,Backend Developer,Bachelor's,"FastAPI, React, SQL",3,Full-time,2506000.0,3171000.0
+,Software Engineer,Bachelor's,"AWS, Data Analysis",2,Full-time,3234000.0,3569000.0
+1.9,Machine Learning Engineer,Bachelor's,"Data Analysis, FastAPI, Machine Learning, TypeScript",4,Full-time,1112000.0,1296000.0
+9.1,Backend Developer,Bachelor's,"Data Analysis, Machine Learning",2,Full-time,2089000.0,2418000.0
+0.9,Software Engineer,Bachelor's,"AWS, FastAPI, Machine Learning, Python, SQL",5,Full-time,875000.0,972000.0
+10.9,Frontend Developer,High School,"Java, Machine Learning, TypeScript",3,Full-time,1876000.0,2336000.0
+7.3,Backend Developer,Bachelor's,"Kubernetes, Machine Learning",2,Full-time,1630000.0,2109000.0
+3.2,QA Engineer,Master's,"Java, Kubernetes, React, SQL, TensorFlow",5,Full-time,1359000.0,1560000.0
+2.3,Software Engineer,High School,"AWS, Data Analysis, Kubernetes, React",4,Part-time,561000.0,651000.0
+12.9,DevOps Engineer,Bachelor's,"AWS, React, SQL, TensorFlow, TypeScript",5,Remote,3142000.0,3633000.0
+3.8,QA Engineer,Master's,"Docker, Python",2,Full-time,1222000.0,1438000.0
+20.4,Cloud Architect,Master's,"AWS, Data Analysis",2,Remote,5723000.0,6389000.0
+12.8,QA Engineer,Master's,"Data Analysis, Machine Learning, React, TensorFlow, TypeScript",5,Full-time,2787000.0,3653000.0
+7.6,Data Scientist,Master's,"Data Analysis, FastAPI, Machine Learning, Python, TypeScript",5,Full-time,2216000.0,2819000.0
+13.0,Cloud Architect,Master's,"Data Analysis, Python, SQL",3,Part-time,2207000.0,2484000.0
+0.5,QA Engineer,Bachelor's,"AWS, Kubernetes, Python, TensorFlow",4,Contract,,960000.0
+21.1,Frontend Developer,Bachelor's,"Data Analysis, Machine Learning, Python, React, TypeScript",5,Contract,4063000.0,5475000.0
+10.6,Backend Developer,Master's,"AWS, Docker, Machine Learning, Python, TensorFlow",5,Full-time,3086000.0,3496000.0
+17.2,DevOps Engineer,Bachelor's,"AWS, React, TensorFlow",3,Contract,3441000.0,4487000.0
+1.8,Backend Developer,High School,"Docker, Machine Learning",2,Full-time,822000.0,1068000.0
+10.7,Machine Learning Engineer,Bachelor's,"AWS, Docker, FastAPI, Java, Kubernetes",5,Full-time,2544000.0,3221000.0
+10.8,QA Engineer,Bachelor's,"Kubernetes, React, SQL",3,Full-time,2048000.0,2633000.0
+20.6,QA Engineer,Bachelor's,"AWS, Python, React, SQL",4,Remote,4204000.0,5089000.0
+12.6,Frontend Developer,Bachelor's,"Data Analysis, FastAPI, Machine Learning",3,Full-time,2432000.0,3187000.0
+10.4,Cloud Architect,Master's,"Docker, Machine Learning, Python",3,Contract,3003000.0,4024000.0
+5.9,Frontend Developer,PhD,"Docker, Java, Python",3,Full-time,1877000.0,2159000.0
+7.3,Data Analyst,Bachelor's,"AWS, Java, Machine Learning",3,Contract,1973000.0,2238000.0
+11.5,DevOps Engineer,PhD,"AWS, Java, Python, TensorFlow, TypeScript",5,Part-time,1713000.0,2313000.0
+9.7,Backend Developer,High School,"Java, Kubernetes",2,Remote,1686000.0,2175000.0
+0.5,Data Scientist,PhD,"AWS, React",2,Full-time,,1300000.0
+18.2,Product Manager,PhD,"Data Analysis, React",2,Full-time,4445000.0,5949000.0
+19.7,Frontend Developer,High School,"Data Analysis, Kubernetes, React, TensorFlow, TypeScript",5,,3282000.0,3960000.0
+3.1,Machine Learning Engineer,Master's,"FastAPI, Java, Machine Learning",3,Full-time,1477000.0,1688000.0
+12.2,Data Scientist,PhD,"AWS, Data Analysis, React",3,Full-time,3905000.0,4307000.0
+2.4,QA Engineer,Master's,"Java, Python",2,Full-time,866000.0,1076000.0
+14.8,Data Scientist,PhD,"Docker, Kubernetes, React, TypeScript",4,Full-time,4064000.0,5046000.0
+6.2,Data Analyst,Bachelor's,"Docker, Python",2,Full-time,1526000.0,1826000.0
+14.5,Cloud Architect,High School,"Docker, Kubernetes",2,Full-time,2671000.0,3232000.0
+16.0,Software Engineer,Master's,"Docker, TypeScript",2,Remote,3662000.0,4639000.0
+16.9,DevOps Engineer,Master's,"AWS, FastAPI, Python, TensorFlow",4,Full-time,4074000.0,5090000.0
+2.4,DevOps Engineer,Master's,"AWS, FastAPI, Java, Kubernetes, TensorFlow",5,Remote,1597000.0,1867000.0
+20.2,Frontend Developer,Bachelor's,"Docker, Java, Python, TensorFlow",4,Remote,4243000.0,4941000.0
+5.1,Product Manager,Bachelor's,"Data Analysis, React",2,Full-time,1666000.0,1914000.0
+0.8,Backend Developer,Bachelor's,"AWS, Kubernetes, Python, TypeScript",4,Part-time,577000.0,710000.0
+12.2,Backend Developer,Master's,"AWS, Docker, Python",3,Full-time,3354000.0,3751000.0
+8.2,Backend Developer,High School,"AWS, Data Analysis, Docker, React, TypeScript",5,Part-time,931000.0,1111000.0
+18.3,Cloud Architect,,"FastAPI, Kubernetes, TypeScript",3,Full-time,4693000.0,5762000.0
+17.8,Product Manager,Master's,"Java, React, SQL, TypeScript",4,Full-time,4692000.0,5277000.0
+7.0,Frontend Developer,Bachelor's,"FastAPI, Java, Machine Learning, Python, TypeScript",5,Full-time,1626000.0,2077000.0
+21.0,QA Engineer,Bachelor's,"AWS, Data Analysis, FastAPI, Kubernetes, SQL",5,Full-time,3796000.0,4930000.0
+6.4,Cloud Architect,Bachelor's,"Docker, Machine Learning",2,Remote,1856000.0,2395000.0
+11.3,QA Engineer,PhD,"AWS, Docker, Kubernetes",3,Part-time,1724000.0,2274000.0
+5.6,Data Analyst,Master's,"AWS, TensorFlow",2,Part-time,981000.0,1141000.0
+20.6,Frontend Developer,Bachelor's,"AWS, FastAPI, Java",3,Remote,4061000.0,4978000.0
+3.6,Data Analyst,Bachelor's,"Data Analysis, FastAPI",2,Part-time,721000.0,786000.0
+1.0,Frontend Developer,Bachelor's,"Data Analysis, Docker, Kubernetes",3,Full-time,653000.0,866000.0
+9.6,Machine Learning Engineer,Bachelor's,"Machine Learning, TensorFlow",2,Remote,2614000.0,2859000.0
+21.8,Backend Developer,PhD,"AWS, Docker, React, TensorFlow, TypeScript",5,Full-time,6093000.0,6960000.0
+19.6,QA Engineer,Master's,"AWS, Data Analysis, FastAPI",3,Full-time,4022000.0,5207000.0
+16.5,DevOps Engineer,Bachelor's,"AWS, Kubernetes, SQL, TensorFlow, TypeScript",5,Full-time,3702000.0,4189000.0
+19.6,Frontend Developer,Master's,"Python, React",2,Remote,4177000.0,5337000.0
+19.7,Backend Developer,Bachelor's,"Java, React, SQL, TensorFlow",4,Full-time,3502000.0,4558000.0
+11.4,Machine Learning Engineer,Master's,"Kubernetes, Python, SQL",3,Full-time,2822000.0,3593000.0
+7.0,Product Manager,Bachelor's,"Docker, Kubernetes",2,Full-time,1916000.0,2452000.0
+17.0,Frontend Developer,Master's,"AWS, Java, Machine Learning, React",4,Full-time,4050000.0,4717000.0
+14.6,DevOps Engineer,PhD,"Data Analysis, Docker, Kubernetes, SQL",4,Full-time,4285000.0,4829000.0
+8.2,Frontend Developer,Bachelor's,"AWS, Machine Learning",2,Part-time,1169000.0,1308000.0
+2.1,Frontend Developer,Master's,"React, TensorFlow",2,Remote,1184000.0,1355000.0
+16.4,QA Engineer,PhD,"Docker, Kubernetes, Python, SQL, TypeScript",5,Full-time,4375000.0,5167000.0
+5.8,Frontend Developer,Bachelor's,"Docker, Machine Learning, SQL, TensorFlow",4,Full-time,1533000.0,1808000.0
+20.6,Software Engineer,Bachelor's,"Data Analysis, FastAPI, Java, Kubernetes, SQL",5,Full-time,4018000.0,4938000.0
+5.3,Frontend Developer,Master's,"AWS, TypeScript",2,Full-time,1528000.0,1933000.0
+2.7,DevOps Engineer,Bachelor's,"AWS, Docker, Machine Learning",3,Full-time,1111000.0,1428000.0
+18.3,Software Engineer,High School,"Java, TensorFlow",2,Part-time,1744000.0,2079000.0
+3.4,Frontend Developer,Bachelor's,"Docker, Machine Learning, TensorFlow",3,Full-time,1259000.0,1427000.0
+3.9,Data Scientist,Master's,"AWS, Kubernetes, React",3,Full-time,1765000.0,1964000.0
+13.2,DevOps Engineer,Bachelor's,"AWS, Java, Kubernetes, React, TypeScript",5,Full-time,3334000.0,3629000.0
+19.2,Data Analyst,Bachelor's,"AWS, Java, Kubernetes, Python, TensorFlow",5,Full-time,4370000.0,4785000.0
+4.3,QA Engineer,Master's,"AWS, Docker, Kubernetes, Machine Learning, React",5,Full-time,1469000.0,1844000.0
+6.8,Frontend Developer,Bachelor's,"Machine Learning, TypeScript",2,Remote,1940000.0,2198000.0
+17.1,Cloud Architect,Master's,"Data Analysis, Kubernetes, TensorFlow, TypeScript",4,Contract,5267000.0,5844000.0
+21.4,Machine Learning Engineer,Bachelor's,"Data Analysis, FastAPI, SQL, TensorFlow, TypeScript",5,Remote,4511000.0,5555000.0
+11.0,Data Analyst,PhD,"Data Analysis, Docker, Machine Learning, SQL",4,Remote,3304000.0,3786000.0
+3.2,DevOps Engineer,Master's,"Docker, Python",2,Full-time,1439000.0,1603000.0
+0.3,Data Analyst,Bachelor's,"Data Analysis, Kubernetes, Python, React, TensorFlow",5,Remote,,980000.0
+5.1,Data Analyst,Master's,"AWS, SQL, TensorFlow, TypeScript",4,Full-time,1617000.0,2094000.0
+2.9,DevOps Engineer,Bachelor's,"Data Analysis, Docker, Kubernetes, Machine Learning",4,Full-time,1175000.0,1564000.0
+14.9,Machine Learning Engineer,Bachelor's,"AWS, Docker, React, SQL, TensorFlow",5,Full-time,3090000.0,4086000.0
+2.7,DevOps Engineer,Bachelor's,"Data Analysis, Docker, Machine Learning, React, TensorFlow",5,Full-time,1126000.0,1390000.0
+11.1,Cloud Architect,Master's,"Data Analysis, FastAPI, Kubernetes, Machine Learning, TypeScript",5,Full-time,3553000.0,4147000.0
+15.3,QA Engineer,High School,"Data Analysis, Machine Learning, Python",3,Full-time,2360000.0,3059000.0
+12.8,QA Engineer,Bachelor's,"AWS, Data Analysis, Kubernetes, Python, TensorFlow",5,Part-time,1526000.0,1976000.0
+4.4,Data Scientist,Bachelor's,"Docker, Java, Machine Learning, React",4,Contract,1475000.0,1924000.0
+17.7,DevOps Engineer,Bachelor's,"Data Analysis, Docker, FastAPI, Machine Learning, TypeScript",5,Full-time,3925000.0,4459000.0
+15.7,Data Scientist,Bachelor's,"React, TensorFlow",2,Full-time,3440000.0,3884000.0
+16.3,Product Manager,Bachelor's,"SQL, TensorFlow",2,Contract,4130000.0,4674000.0
+2.9,QA Engineer,Bachelor's,"Docker, Java",2,Full-time,716000.0,884000.0
+2.7,Software Engineer,High School,"AWS, Machine Learning",2,Full-time,796000.0,1041000.0
+20.4,Product Manager,Master's,"AWS, Python",2,Full-time,5048000.0,6020000.0
+8.7,QA Engineer,Bachelor's,"FastAPI, Java, Python, TypeScript",4,Full-time,1960000.0,2181000.0
+6.6,Cloud Architect,Master's,"React, TensorFlow",2,Full-time,2292000.0,2917000.0
+10.7,Frontend Developer,Bachelor's,"AWS, Docker, Kubernetes, Python, React",5,Contract,2325000.0,2987000.0
+14.6,Data Scientist,High School,"FastAPI, Kubernetes, SQL",3,Contract,2978000.0,3333000.0
+21.0,QA Engineer,Bachelor's,"Data Analysis, Machine Learning, SQL, TypeScript",4,Part-time,2001000.0,2660000.0
+6.3,QA Engineer,Bachelor's,"Docker, Kubernetes, Machine Learning, TypeScript",4,Full-time,1457000.0,1926000.0
+20.3,DevOps Engineer,Bachelor's,"FastAPI, Python, React",3,Contract,4257000.0,5239000.0
+0.5,QA Engineer,Master's,"Data Analysis, React, TypeScript",3,Part-time,,500000.0
+12.2,Software Engineer,Bachelor's,"AWS, FastAPI, SQL, TensorFlow, TypeScript",5,Full-time,2950000.0,3287000.0
+13.9,Product Manager,Bachelor's,"Data Analysis, Docker, Machine Learning, TensorFlow",4,Full-time,3354000.0,3814000.0
+2.3,Software Engineer,,"Java, React, TensorFlow, TypeScript",4,Full-time,1014000.0,1276000.0
+3.1,QA Engineer,High School,"Java, Machine Learning, React, SQL, TypeScript",5,Full-time,880000.0,1018000.0
+9.2,Product Manager,Bachelor's,"Java, Kubernetes, Machine Learning, Python, SQL",5,Full-time,2532000.0,2911000.0
+21.3,QA Engineer,Bachelor's,"AWS, Docker, FastAPI, Kubernetes, React",5,Full-time,4333000.0,5073000.0
+13.1,DevOps Engineer,Bachelor's,"Data Analysis, Java, React",3,Full-time,2738000.0,3299000.0
+20.5,Software Engineer,Bachelor's,"Data Analysis, React, TensorFlow",3,Full-time,3669000.0,4901000.0
+17.7,Software Engineer,Master's,"FastAPI, Python",2,Full-time,4209000.0,4784000.0
+10.3,Frontend Developer,PhD,"Kubernetes, Python",2,Remote,3182000.0,3612000.0
+17.3,Data Analyst,High School,"Java, Machine Learning, TypeScript",3,Full-time,3000000.0,3427000.0
+0.4,Data Scientist,Master's,"Docker, FastAPI, Kubernetes, SQL, TensorFlow",5,Full-time,,1555000.0
+2.4,Cloud Architect,Master's,"Java, React",2,Full-time,1381000.0,1814000.0
+18.2,Machine Learning Engineer,Bachelor's,"Machine Learning, SQL, TypeScript",3,Remote,3750000.0,4720000.0
+17.5,Backend Developer,Master's,"Data Analysis, Java, SQL, TensorFlow, TypeScript",5,Full-time,3935000.0,5101000.0
+5.1,Machine Learning Engineer,Master's,"Docker, SQL, TensorFlow",3,Remote,2128000.0,2359000.0
+11.7,Backend Developer,PhD,"Java, Machine Learning, Python, TensorFlow",4,Full-time,3265000.0,4071000.0
+13.3,Backend Developer,PhD,"Docker, Python, SQL, TensorFlow",4,Full-time,3530000.0,4508000.0
+19.1,Software Engineer,High School,"Machine Learning, SQL, TypeScript",3,Full-time,3279000.0,3699000.0
+13.3,DevOps Engineer,Bachelor's,"AWS, FastAPI, Python, React, TypeScript",5,Full-time,2636000.0,3370000.0
+9.1,Data Analyst,Bachelor's,"Docker, Machine Learning, React",3,Contract,2026000.0,2441000.0
+8.2,QA Engineer,Bachelor's,"AWS, Java, Machine Learning, TensorFlow",4,Remote,2028000.0,2494000.0
+9.4,Frontend Developer,Bachelor's,"FastAPI, React",2,Full-time,1840000.0,2337000.0
+14.3,Cloud Architect,PhD,"AWS, Docker, React, SQL, TypeScript",5,Remote,4320000.0,5542000.0
+19.1,Cloud Architect,High School,"AWS, Java",2,Full-time,3484000.0,3984000.0
+10.0,QA Engineer,Bachelor's,"FastAPI, Java, Kubernetes, React, TypeScript",5,Full-time,2194000.0,2509000.0
+5.5,Frontend Developer,Master's,"AWS, Machine Learning, React, SQL, TypeScript",5,Full-time,1755000.0,2188000.0
+5.2,Cloud Architect,Bachelor's,"Docker, FastAPI, Kubernetes, TensorFlow, TypeScript",5,Full-time,1951000.0,2366000.0
+16.4,DevOps Engineer,Bachelor's,"Java, Python, TensorFlow, TypeScript",4,Contract,4151000.0,4545000.0
+18.0,Software Engineer,PhD,"Data Analysis, Java, Machine Learning, SQL, TypeScript",5,,4643000.0,5781000.0
+2.3,Machine Learning Engineer,Bachelor's,"Java, Kubernetes, TensorFlow",3,Full-time,1336000.0,1690000.0
+1.5,Product Manager,Bachelor's,"Python, SQL",2,Full-time,1100000.0,1205000.0
+13.1,Data Scientist,High School,"Java, Kubernetes",2,Full-time,2605000.0,95000000.0
+3.2,Backend Developer,PhD,"Data Analysis, Docker, Python, React, TypeScript",5,Full-time,1303000.0,1753000.0
+18.1,Data Analyst,Bachelor's,"Docker, Java, TensorFlow",3,Part-time,2122000.0,2337000.0
+6.8,Data Scientist,Bachelor's,"Kubernetes, Machine Learning, React, SQL",4,Full-time,1716000.0,2281000.0
+3.2,Backend Developer,Bachelor's,"React, TypeScript",2,Full-time,1112000.0,1262000.0
+20.3,Machine Learning Engineer,Bachelor's,"AWS, Docker, React, SQL",4,Full-time,3741000.0,-50000.0
+3.6,DevOps Engineer,PhD,"FastAPI, Machine Learning, Python, TypeScript",4,Full-time,1790000.0,2181000.0
+6.3,Machine Learning Engineer,Bachelor's,"Docker, Java, Python, TypeScript",4,Full-time,1733000.0,2185000.0
+3.4,QA Engineer,PhD,"FastAPI, React, TypeScript",3,Contract,1326000.0,1659000.0
+2.5,Software Engineer,Bachelor's,"Docker, FastAPI, React, TensorFlow, TypeScript",5,Remote,1024000.0,1241000.0
+0.5,QA Engineer,Bachelor's,"Docker, Machine Learning, Python, React, SQL",5,Full-time,,603000.0
+1.2,Data Analyst,Master's,"Docker, FastAPI, Python, React",4,Remote,992000.0,1157000.0
+3.8,Cloud Architect,Bachelor's,"Docker, Kubernetes, SQL",3,Full-time,1591000.0,1869000.0
+1.2,Cloud Architect,Bachelor's,"Docker, Java, React, TensorFlow",4,Full-time,1038000.0,1285000.0
+13.0,Data Scientist,Master's,"FastAPI, SQL",2,Part-time,2052000.0,2442000.0
+15.0,QA Engineer,Bachelor's,"FastAPI, Java, TensorFlow, TypeScript",4,Part-time,1640000.0,2129000.0
+8.7,DevOps Engineer,Bachelor's,"Machine Learning, Python, SQL, TensorFlow",4,Contract,2238000.0,2806000.0
+7.0,QA Engineer,PhD,"Docker, TypeScript",2,Full-time,1971000.0,2357000.0
+11.1,Cloud Architect,Bachelor's,"AWS, FastAPI, Java",3,Full-time,2759000.0,3405000.0
+19.3,DevOps Engineer,Bachelor's,"AWS, Data Analysis",2,Full-time,3555000.0,4739000.0
+18.7,Frontend Developer,High School,"Kubernetes, React",2,Full-time,2786000.0,3694000.0
+1.0,Data Scientist,Bachelor's,"AWS, FastAPI, Kubernetes, React",4,Part-time,675000.0,745000.0
+4.0,Data Scientist,Bachelor's,"Data Analysis, TensorFlow",2,Full-time,1350000.0,1583000.0
+5.2,Frontend Developer,Master's,"Data Analysis, SQL",2,Full-time,1524000.0,1809000.0
+5.5,Cloud Architect,Bachelor's,"FastAPI, TensorFlow",2,Full-time,1901000.0,2139000.0
+12.6,DevOps Engineer,Master's,"Kubernetes, React, TensorFlow",3,Full-time,3327000.0,3803000.0
+9.2,Backend Developer,Bachelor's,"Java, Kubernetes, Machine Learning, SQL, TypeScript",5,Full-time,2470000.0,2697000.0
+1.1,Machine Learning Engineer,Bachelor's,"AWS, FastAPI, Kubernetes, Python",4,Full-time,1087000.0,1343000.0
+8.2,DevOps Engineer,Bachelor's,"AWS, FastAPI, Python, TensorFlow",4,Full-time,1924000.0,2490000.0
+11.5,Product Manager,Master's,"AWS, Data Analysis, Docker, Java, Machine Learning",5,Full-time,3209000.0,3983000.0
+2.2,QA Engineer,Bachelor's,"Machine Learning, Python, SQL",3,Full-time,894000.0,985000.0
+18.3,Data Analyst,Bachelor's,"Docker, Kubernetes, SQL",3,Full-time,3611000.0,4385000.0
+1.1,Product Manager,Master's,"AWS, Docker, TensorFlow",3,,678000.0,-50000.0
+20.3,QA Engineer,Bachelor's,"AWS, Python",2,Full-time,3503000.0,4467000.0
+2.2,Backend Developer,Bachelor's,"Machine Learning, TypeScript",2,Full-time,929000.0,1246000.0
+18.6,QA Engineer,Master's,"FastAPI, Machine Learning",2,Full-time,4347000.0,5014000.0
+19.9,Frontend Developer,Bachelor's,"AWS, TensorFlow, TypeScript",3,Remote,4196000.0,-50000.0
+21.6,Data Scientist,High School,"FastAPI, React, SQL, TensorFlow",4,Contract,3506000.0,4701000.0
+17.6,Backend Developer,Bachelor's,"FastAPI, React, SQL",3,Full-time,3658000.0,4238000.0
+17.1,Data Scientist,Bachelor's,"AWS, Data Analysis, Kubernetes, Machine Learning, TensorFlow",5,Full-time,3584000.0,4515000.0
+14.1,Data Scientist,Bachelor's,"Java, Kubernetes, Python, SQL",4,Full-time,3367000.0,3775000.0
+17.1,Cloud Architect,Master's,"Kubernetes, Machine Learning, Python",3,Remote,4511000.0,5565000.0
+3.0,Data Analyst,Bachelor's,"AWS, Data Analysis, Java, Kubernetes",4,Full-time,1173000.0,1322000.0
+11.8,Machine Learning Engineer,Master's,"Data Analysis, Kubernetes, React, SQL",4,Full-time,3523000.0,3835000.0
+11.3,Cloud Architect,PhD,"Data Analysis, Machine Learning, Python, React, TensorFlow",5,Remote,3952000.0,4777000.0
+18.9,Software Engineer,Master's,"FastAPI, SQL",2,Part-time,2641000.0,3165000.0
+10.2,Machine Learning Engineer,Master's,"Data Analysis, FastAPI, Kubernetes",3,Full-time,3070000.0,3454000.0
+8.5,Data Analyst,Master's,"FastAPI, Java, Kubernetes, React, TypeScript",5,Full-time,2037000.0,2701000.0
+14.1,Frontend Developer,PhD,"Docker, Kubernetes, SQL, TensorFlow",4,Full-time,4267000.0,4714000.0
+5.9,Data Analyst,Bachelor's,"Data Analysis, FastAPI, Machine Learning, React, SQL",5,Full-time,1597000.0,1775000.0
+3.1,Cloud Architect,Bachelor's,"AWS, Java, React, TensorFlow",4,Full-time,1509000.0,1905000.0
+10.5,Software Engineer,Bachelor's,"AWS, Docker, Kubernetes, TypeScript",4,Remote,2517000.0,2993000.0
+9.2,Software Engineer,Bachelor's,"AWS, Data Analysis, Kubernetes, Machine Learning, TypeScript",5,Remote,1987000.0,2656000.0
+5.1,QA Engineer,Bachelor's,"AWS, Java, Kubernetes, Python",4,Full-time,1146000.0,1498000.0
+8.1,DevOps Engineer,Master's,"AWS, Python",2,Full-time,2268000.0,2670000.0
+8.1,DevOps Engineer,High School,"Data Analysis, FastAPI",2,Full-time,1333000.0,1773000.0
+7.2,Backend Developer,PhD,"AWS, Docker, Machine Learning, SQL, TensorFlow",5,Full-time,2498000.0,3071000.0
+8.3,Backend Developer,Bachelor's,"AWS, Data Analysis, Java",3,Contract,1943000.0,2397000.0
+15.1,Product Manager,High School,"FastAPI, Kubernetes, Python, TypeScript",4,Full-time,2631000.0,3115000.0
+6.5,DevOps Engineer,Bachelor's,"Data Analysis, Python, TensorFlow",3,Full-time,1781000.0,2020000.0
+20.9,Data Scientist,Bachelor's,"Python, React, SQL",3,Full-time,4651000.0,5127000.0
+20.2,Product Manager,Bachelor's,"AWS, Docker, Kubernetes, Machine Learning, TensorFlow",5,Full-time,4868000.0,95000000.0
+10.6,Product Manager,High School,"Data Analysis, Machine Learning, React",3,Full-time,2259000.0,2537000.0
+7.2,Data Scientist,Bachelor's,"FastAPI, Kubernetes, React",3,Part-time,1283000.0,1418000.0
+11.8,Frontend Developer,Bachelor's,"Docker, Kubernetes, Machine Learning, TypeScript",4,Contract,2818000.0,3196000.0
+18.7,Data Analyst,Bachelor's,"Java, Kubernetes, Python, TensorFlow",4,Full-time,3897000.0,4592000.0
+14.4,Product Manager,Bachelor's,"Data Analysis, Python, TensorFlow",3,Contract,3421000.0,4037000.0
+17.7,Data Scientist,Bachelor's,"Data Analysis, Kubernetes",2,Full-time,3475000.0,4330000.0
+11.7,Software Engineer,Bachelor's,"AWS, Kubernetes, TypeScript",3,Contract,2750000.0,-50000.0
+13.9,DevOps Engineer,Bachelor's,"Data Analysis, Docker, Kubernetes, React",4,Full-time,3055000.0,3545000.0
+6.3,Backend Developer,High School,"AWS, Data Analysis, TypeScript",3,Full-time,1352000.0,1773000.0
+16.2,QA Engineer,Bachelor's,"Java, Python, TypeScript",3,Remote,3425000.0,3965000.0
+4.5,DevOps Engineer,Master's,"AWS, Data Analysis, FastAPI, TensorFlow, TypeScript",5,Full-time,1683000.0,2103000.0
+15.3,QA Engineer,PhD,"Kubernetes, Python",2,Full-time,3864000.0,4800000.0
+18.9,Machine Learning Engineer,PhD,"AWS, FastAPI, Kubernetes, SQL",4,Full-time,4832000.0,6216000.0
+2.9,Backend Developer,Bachelor's,"Data Analysis, Java",2,Full-time,916000.0,1210000.0
+13.5,Data Scientist,Bachelor's,"Machine Learning, TensorFlow, TypeScript",3,Full-time,3204000.0,3610000.0
+2.1,DevOps Engineer,Bachelor's,"Data Analysis, FastAPI, Kubernetes, Machine Learning",4,Full-time,1071000.0,1312000.0
+16.0,Data Scientist,Master's,"Kubernetes, Machine Learning, Python, SQL, TypeScript",5,Remote,4250000.0,5075000.0
+1.9,Backend Developer,Master's,"AWS, React, TypeScript",3,Full-time,1061000.0,1360000.0
+20.6,Frontend Developer,Master's,"Kubernetes, React, TypeScript",3,Full-time,4913000.0,5794000.0
+3.0,Data Scientist,Master's,"AWS, Data Analysis",2,Full-time,1503000.0,1856000.0
+21.1,Software Engineer,Bachelor's,"FastAPI, React, TypeScript",3,Contract,4807000.0,5256000.0
+17.6,DevOps Engineer,Master's,"Java, Python",2,Full-time,4111000.0,4931000.0
+13.1,QA Engineer,Master's,"AWS, Java, Machine Learning",3,Full-time,3320000.0,3820000.0
+17.2,Data Scientist,Bachelor's,"AWS, Java",2,Full-time,3765000.0,4321000.0
+17.5,Backend Developer,PhD,"FastAPI, Kubernetes, React, SQL",4,Part-time,2758000.0,3360000.0
+20.8,Machine Learning Engineer,Bachelor's,"Data Analysis, FastAPI, Machine Learning, Python, React",5,Contract,4635000.0,5731000.0
+5.6,Cloud Architect,PhD,"AWS, Python, React",3,Full-time,2288000.0,2840000.0
+13.0,Backend Developer,Master's,"AWS, Python, SQL",3,Contract,3344000.0,4051000.0
+2.1,QA Engineer,Bachelor's,"Data Analysis, Java, Python, React, TypeScript",5,Full-time,930000.0,1042000.0
+13.6,Machine Learning Engineer,Master's,"Data Analysis, FastAPI, Machine Learning, TensorFlow, TypeScript",5,Full-time,3743000.0,4444000.0
+3.8,Software Engineer,High School,"AWS, Kubernetes",2,Full-time,950000.0,1064000.0
+12.4,DevOps Engineer,Master's,"AWS, FastAPI, TensorFlow",3,Full-time,3412000.0,3738000.0
+12.6,Product Manager,Master's,"AWS, Data Analysis, Machine Learning, Python",4,Full-time,3262000.0,4064000.0
+10.3,QA Engineer,Master's,"AWS, SQL",2,Full-time,2756000.0,3020000.0
+11.5,Cloud Architect,Master's,"Kubernetes, Python",2,Full-time,3331000.0,3920000.0
+16.8,Cloud Architect,Bachelor's,"Docker, Kubernetes, React",3,Full-time,3860000.0,4504000.0
+17.6,Product Manager,Bachelor's,"Java, React, TensorFlow",3,Full-time,3841000.0,4404000.0
+,Frontend Developer,Bachelor's,"Python, TypeScript",2,Part-time,1347000.0,1593000.0
+13.2,Backend Developer,High School,"Java, SQL, TensorFlow, TypeScript",4,Part-time,1402000.0,1621000.0
+20.5,Data Scientist,Bachelor's,"Python, SQL",2,Full-time,4226000.0,0.0
+2.6,Backend Developer,Bachelor's,"FastAPI, Python, SQL",3,Full-time,887000.0,1157000.0
+2.6,Frontend Developer,Bachelor's,"Kubernetes, Python, SQL, TypeScript",4,Full-time,1053000.0,1157000.0
+1.9,Software Engineer,Bachelor's,"Kubernetes, SQL, TensorFlow",3,Full-time,925000.0,1074000.0
+14.5,Machine Learning Engineer,Master's,"AWS, Data Analysis, FastAPI, Java, Python",5,Full-time,3948000.0,4542000.0
+9.2,DevOps Engineer,Bachelor's,"Java, Python, SQL, TensorFlow, TypeScript",5,Full-time,2258000.0,2749000.0
+17.0,Frontend Developer,Master's,"Docker, FastAPI, Java, Kubernetes",4,Part-time,2201000.0,2895000.0
+14.8,QA Engineer,Bachelor's,"AWS, FastAPI, React",3,Full-time,2707000.0,3371000.0
+7.3,Backend Developer,Bachelor's,"FastAPI, Kubernetes, TensorFlow",3,Full-time,2015000.0,2202000.0
+19.8,QA Engineer,Bachelor's,"Java, React, TensorFlow, TypeScript",4,Full-time,4245000.0,4693000.0
+16.8,Product Manager,,"Data Analysis, Docker, FastAPI, React, SQL",5,Remote,3531000.0,4650000.0
+6.0,Software Engineer,Bachelor's,"Machine Learning, Python, React",3,Full-time,1506000.0,1852000.0
+8.0,Machine Learning Engineer,Bachelor's,"Docker, Java, Kubernetes, SQL, TypeScript",5,Remote,2476000.0,2764000.0
+6.9,Data Analyst,Bachelor's,"Docker, Python, React, SQL",4,Full-time,1666000.0,1974000.0
+3.5,DevOps Engineer,,"Docker, Java",2,Full-time,1203000.0,1482000.0
+3.3,Frontend Developer,Bachelor's,"AWS, Docker, Python, TensorFlow",4,Full-time,964000.0,1265000.0
+20.6,DevOps Engineer,Bachelor's,"Data Analysis, FastAPI",2,Full-time,3821000.0,4809000.0
+9.6,QA Engineer,Master's,"AWS, SQL, TypeScript",3,Remote,2541000.0,2948000.0
+8.4,Frontend Developer,Bachelor's,"FastAPI, Machine Learning, React, TypeScript",4,Full-time,1762000.0,2292000.0
+16.1,Software Engineer,PhD,"FastAPI, React",2,Remote,4809000.0,5230000.0
+12.2,Frontend Developer,Master's,"FastAPI, Kubernetes, Machine Learning, SQL, TypeScript",5,Full-time,3230000.0,3896000.0
+20.6,QA Engineer,PhD,"FastAPI, Java, TensorFlow",3,Remote,4793000.0,6420000.0
+17.2,Data Analyst,Master's,"AWS, Kubernetes, TensorFlow",3,Remote,3877000.0,5115000.0
+10.5,Cloud Architect,Bachelor's,"Docker, Java",2,Full-time,2837000.0,3094000.0
+8.3,QA Engineer,Bachelor's,"Data Analysis, FastAPI, Kubernetes, Python",4,Full-time,2003000.0,2184000.0
+21.7,Data Scientist,Bachelor's,"Docker, Java, Python",3,Part-time,2476000.0,2915000.0
+15.8,Machine Learning Engineer,Master's,"FastAPI, TensorFlow",2,Full-time,4105000.0,4781000.0
+20.9,Software Engineer,Bachelor's,"AWS, Docker, Kubernetes, React, SQL",5,Remote,4036000.0,5092000.0
+2.6,Software Engineer,Bachelor's,"Data Analysis, Machine Learning, React, SQL",4,Full-time,1042000.0,1325000.0
+18.7,Cloud Architect,PhD,"Data Analysis, Machine Learning, React, TypeScript",4,Full-time,4809000.0,6275000.0
+14.0,QA Engineer,Bachelor's,"Java, React, SQL",3,Full-time,2566000.0,3272000.0
+2.7,Data Scientist,Bachelor's,"Data Analysis, FastAPI, Java, Machine Learning, TypeScript",5,Part-time,669000.0,806000.0
+12.9,Data Analyst,Master's,"Data Analysis, Kubernetes, Python, SQL",4,Remote,3455000.0,3783000.0
+15.1,DevOps Engineer,High School,"Kubernetes, React, TensorFlow",3,Full-time,2593000.0,3227000.0
+0.3,Software Engineer,Bachelor's,"Data Analysis, FastAPI",2,Contract,,784000.0
+10.0,QA Engineer,Master's,"Kubernetes, TensorFlow",2,Remote,2747000.0,3222000.0
+18.2,Cloud Architect,High School,"AWS, Docker, Java",3,Full-time,3117000.0,3975000.0
+6.5,DevOps Engineer,Bachelor's,"AWS, Data Analysis, Docker, Java, TypeScript",5,Full-time,1818000.0,1997000.0
+10.1,Data Analyst,Bachelor's,"AWS, Java, Kubernetes, TypeScript",4,Part-time,1182000.0,1546000.0
+9.7,Frontend Developer,Master's,"Docker, Java, Python",3,Full-time,2089000.0,2819000.0
+6.6,Data Analyst,Bachelor's,"Java, TensorFlow",2,Full-time,1594000.0,1739000.0
+20.2,Backend Developer,PhD,"AWS, Machine Learning",2,Contract,6264000.0,7109000.0
+17.2,QA Engineer,Master's,"AWS, Docker, Kubernetes, TypeScript",4,Full-time,4350000.0,4749000.0
+2.4,Software Engineer,Bachelor's,"Docker, Java, Kubernetes",3,Remote,898000.0,1123000.0
+21.9,Data Scientist,Bachelor's,"Docker, Python",2,Remote,3985000.0,5321000.0
+19.3,QA Engineer,Bachelor's,"Data Analysis, Machine Learning, React, TypeScript",4,Contract,4471000.0,4862000.0
+6.2,Machine Learning Engineer,Master's,"AWS, Data Analysis, Java, Machine Learning, TensorFlow",5,Full-time,2423000.0,2751000.0
+18.4,Frontend Developer,Bachelor's,"Kubernetes, TypeScript",2,Full-time,3234000.0,4301000.0
+2.3,Data Analyst,Bachelor's,"AWS, Docker, Python, React, TypeScript",5,Full-time,920000.0,1085000.0
+22.0,Data Scientist,Bachelor's,"Data Analysis, Java, Python, React, TensorFlow",5,Full-time,4108000.0,5399000.0
+14.6,DevOps Engineer,PhD,"AWS, Kubernetes, Machine Learning, TensorFlow",4,Part-time,2444000.0,3036000.0
+14.3,Machine Learning Engineer,Bachelor's,"FastAPI, Python",2,Full-time,3157000.0,3580000.0
+2.0,Data Scientist,Master's,"Docker, Java, React",3,Full-time,1104000.0,1392000.0
+19.7,QA Engineer,Bachelor's,"Java, Python, SQL",3,Full-time,3351000.0,4497000.0
+0.6,Data Scientist,PhD,"Data Analysis, TensorFlow",2,Full-time,,1356000.0
+5.3,Software Engineer,Bachelor's,"AWS, React",2,Full-time,1629000.0,1923000.0
+3.1,Product Manager,Bachelor's,"Docker, Java, Kubernetes, Python, SQL",5,Full-time,1432000.0,1777000.0
+17.1,Cloud Architect,PhD,"AWS, Data Analysis, SQL, TensorFlow, TypeScript",5,Contract,6028000.0,6780000.0
+4.4,Data Scientist,PhD,"Java, Kubernetes, SQL, TensorFlow, TypeScript",5,Full-time,2063000.0,2573000.0
+20.0,Data Analyst,Bachelor's,"Docker, Python, React, TypeScript",4,Remote,4145000.0,4710000.0
+14.4,DevOps Engineer,Bachelor's,"Machine Learning, TypeScript",2,Remote,3007000.0,3866000.0
+0.8,Cloud Architect,Bachelor's,"Data Analysis, Docker, Machine Learning, React, TensorFlow",5,Full-time,1286000.0,1426000.0
+0.1,Data Scientist,Bachelor's,"Data Analysis, Java, React, TypeScript",4,Part-time,,531000.0
+1.1,QA Engineer,Bachelor's,"Docker, SQL, TensorFlow, TypeScript",4,Full-time,849000.0,926000.0
+13.3,Product Manager,Master's,"FastAPI, Kubernetes, React",3,Full-time,3716000.0,4286000.0
+17.6,Cloud Architect,Bachelor's,"Docker, Java, Kubernetes, SQL, TypeScript",5,Full-time,3514000.0,4581000.0
+5.2,Frontend Developer,Master's,"Kubernetes, SQL, TensorFlow, TypeScript",4,Full-time,1645000.0,1995000.0
+18.7,QA Engineer,High School,"Machine Learning, SQL",2,Remote,3315000.0,3670000.0
+1.3,Product Manager,High School,"Data Analysis, Python, SQL, TensorFlow",4,Remote,978000.0,1301000.0
+17.6,Data Scientist,Master's,"Data Analysis, Java, Kubernetes, TensorFlow",4,Contract,5156000.0,5692000.0
+20.4,QA Engineer,Bachelor's,"FastAPI, SQL",2,Full-time,3930000.0,4633000.0
+17.0,Data Analyst,Master's,"AWS, Docker, Java, Kubernetes, Python",5,Full-time,4358000.0,4874000.0
+15.4,Frontend Developer,Bachelor's,"Docker, FastAPI, Java, Kubernetes, Python",5,Remote,3069000.0,3854000.0
+18.4,DevOps Engineer,PhD,"AWS, Docker, Machine Learning, SQL, TensorFlow",5,Full-time,5699000.0,6256000.0
+0.9,Frontend Developer,Master's,"SQL, TypeScript",2,Full-time,653000.0,791000.0
+4.4,DevOps Engineer,Master's,"Java, Python, React, TypeScript",4,Full-time,1659000.0,2004000.0
+2.7,QA Engineer,Bachelor's,"Data Analysis, FastAPI, Java, Kubernetes, TensorFlow",5,Full-time,1141000.0,1272000.0
+11.1,Cloud Architect,Bachelor's,"Machine Learning, React, SQL",3,Full-time,2629000.0,3235000.0
+16.4,Machine Learning Engineer,Bachelor's,"Data Analysis, Kubernetes",2,Full-time,3318000.0,4081000.0
+13.9,QA Engineer,Bachelor's,"AWS, Data Analysis, FastAPI, Kubernetes, SQL",5,Full-time,2922000.0,3372000.0
+18.7,Backend Developer,Bachelor's,"AWS, Machine Learning",2,Full-time,3414000.0,4441000.0
+3.4,Data Analyst,High School,"Data Analysis, FastAPI",2,Full-time,710000.0,936000.0
+16.2,Data Analyst,Bachelor's,"React, TensorFlow, TypeScript",3,Full-time,3232000.0,3769000.0
+4.2,Backend Developer,Bachelor's,"Machine Learning, TypeScript",2,Full-time,1300000.0,1474000.0
+6.0,Backend Developer,Bachelor's,"Kubernetes, Python, TypeScript",3,Remote,1430000.0,1824000.0
+15.6,Backend Developer,Bachelor's,"Data Analysis, FastAPI, Kubernetes, Machine Learning, React",5,Full-time,2854000.0,3844000.0
+21.6,Cloud Architect,Bachelor's,"SQL, TensorFlow",2,Part-time,2901000.0,3253000.0
+13.5,Frontend Developer,Master's,"Machine Learning, Python, TypeScript",3,Contract,3337000.0,4162000.0
+1.2,Machine Learning Engineer,Bachelor's,"AWS, FastAPI",2,Full-time,925000.0,1184000.0
+13.6,Frontend Developer,Bachelor's,"Docker, FastAPI, Kubernetes",3,Contract,2790000.0,3551000.0
+0.9,Data Scientist,Bachelor's,"AWS, Data Analysis, FastAPI, Java, Machine Learning",5,Part-time,648000.0,841000.0
+19.5,Frontend Developer,Master's,"FastAPI, Kubernetes",2,Full-time,4750000.0,5280000.0
+15.6,Data Scientist,Bachelor's,"AWS, FastAPI, Kubernetes, Machine Learning, Python",5,Full-time,3590000.0,4081000.0
+3.8,Software Engineer,Bachelor's,"Data Analysis, Kubernetes, SQL",3,Full-time,1323000.0,1515000.0
+2.0,Data Analyst,PhD,"AWS, Data Analysis, FastAPI, SQL, TypeScript",5,Remote,1146000.0,1499000.0
+4.0,Software Engineer,Bachelor's,"Data Analysis, FastAPI, Kubernetes, TensorFlow, TypeScript",5,Contract,1496000.0,1814000.0
+21.6,DevOps Engineer,Master's,"AWS, Data Analysis",2,Remote,5293000.0,6349000.0
+10.1,Data Analyst,Master's,"FastAPI, SQL",2,Remote,2318000.0,3094000.0
+17.2,Data Analyst,High School,"Data Analysis, Java",2,Full-time,2641000.0,3099000.0
+14.0,Backend Developer,Bachelor's,"Data Analysis, Docker, Java, TensorFlow",4,Contract,3098000.0,3834000.0
+12.6,Data Scientist,Master's,"AWS, Data Analysis, Java, TensorFlow, TypeScript",5,Full-time,3452000.0,4022000.0
+,QA Engineer,PhD,"AWS, Docker, Java, Python, TensorFlow",5,Contract,1399000.0,1715000.0
+20.8,Cloud Architect,Bachelor's,"Docker, FastAPI, Java, Python, TensorFlow",5,Full-time,4570000.0,5414000.0
+6.6,Product Manager,Bachelor's,"Docker, React",2,Full-time,1654000.0,2206000.0
+12.7,Software Engineer,Bachelor's,"AWS, FastAPI, React",3,Contract,3084000.0,3463000.0
+15.4,Software Engineer,Bachelor's,"Docker, TensorFlow, TypeScript",3,Contract,3540000.0,4148000.0
+14.3,Frontend Developer,Master's,"Docker, React, SQL",3,Full-time,3204000.0,3946000.0
+20.7,Data Scientist,Bachelor's,"Docker, Java, Machine Learning, React",4,Full-time,4437000.0,0.0
+3.3,Cloud Architect,Master's,"Data Analysis, FastAPI, Machine Learning, React, TypeScript",5,Full-time,1900000.0,2160000.0
+11.2,Machine Learning Engineer,Master's,"Data Analysis, Docker, Java, Kubernetes, TypeScript",5,Remote,3143000.0,3917000.0
+8.9,Machine Learning Engineer,Master's,"Data Analysis, Docker, Java, Kubernetes, Machine Learning",5,Full-time,2722000.0,3152000.0
+10.4,QA Engineer,Master's,"Kubernetes, Machine Learning, TensorFlow, TypeScript",4,Full-time,3035000.0,3310000.0
+2.6,Cloud Architect,Master's,"FastAPI, Kubernetes, SQL, TensorFlow",4,Full-time,1780000.0,2097000.0
+3.0,Machine Learning Engineer,Master's,"Java, Kubernetes, Python",3,Full-time,1490000.0,1886000.0
+6.1,Frontend Developer,Master's,"AWS, Java, Kubernetes, TypeScript",4,Full-time,1874000.0,2196000.0
+6.7,DevOps Engineer,High School,"Data Analysis, Machine Learning, Python, TensorFlow",4,Full-time,1604000.0,1828000.0
+9.4,Product Manager,Bachelor's,"Docker, Kubernetes, Machine Learning, React",4,Contract,2711000.0,3129000.0
+13.4,QA Engineer,Bachelor's,"Data Analysis, Machine Learning",2,Remote,2907000.0,3312000.0
+14.0,Cloud Architect,Master's,"Docker, Machine Learning, SQL, TypeScript",4,Remote,4331000.0,4813000.0
+9.1,QA Engineer,Master's,"Docker, Java",2,Full-time,2389000.0,2760000.0
+9.0,Software Engineer,Bachelor's,"Python, SQL, TensorFlow",3,Full-time,2171000.0,2574000.0
+4.8,Machine Learning Engineer,Bachelor's,"Machine Learning, React",2,Part-time,1076000.0,1170000.0
+12.9,DevOps Engineer,Bachelor's,"Data Analysis, FastAPI, TypeScript",3,Contract,2811000.0,3512000.0
+7.0,Software Engineer,Master's,"AWS, Python, React",3,Full-time,2049000.0,2488000.0
+0.8,Frontend Developer,Bachelor's,"Data Analysis, Kubernetes, Python, SQL",4,Part-time,408000.0,492000.0
+9.2,Data Scientist,Bachelor's,"Docker, FastAPI, TypeScript",3,Contract,2376000.0,2876000.0
+10.4,QA Engineer,Master's,"Java, Machine Learning, SQL, TypeScript",4,Part-time,1594000.0,1772000.0
+5.0,Software Engineer,Master's,"Docker, Python, SQL, TensorFlow, TypeScript",5,Contract,1721000.0,2197000.0
+12.6,Data Scientist,Bachelor's,"Data Analysis, Java, Machine Learning, React, TensorFlow",5,Full-time,2975000.0,3487000.0
+12.4,Data Scientist,Bachelor's,"FastAPI, Java, Kubernetes, SQL, TypeScript",5,Full-time,2907000.0,3463000.0
+15.4,Data Scientist,PhD,"Data Analysis, Docker, Java, Machine Learning",4,Full-time,4627000.0,5297000.0
+14.3,DevOps Engineer,Master's,"Docker, Java, Kubernetes, Machine Learning, TypeScript",5,Full-time,3698000.0,4394000.0
+14.4,Frontend Developer,Master's,"Docker, FastAPI, Machine Learning, TensorFlow, TypeScript",5,Remote,4030000.0,4573000.0
+7.0,QA Engineer,Bachelor's,"Data Analysis, Machine Learning, Python, SQL",4,Full-time,1600000.0,1861000.0
+17.3,Machine Learning Engineer,Bachelor's,"Docker, Kubernetes, Machine Learning, React, SQL",5,Full-time,3730000.0,4470000.0
+12.1,DevOps Engineer,High School,"Data Analysis, Java, React, TypeScript",4,Contract,2481000.0,2859000.0
+9.5,Product Manager,Master's,"AWS, Data Analysis, Docker, SQL",4,Part-time,1487000.0,1795000.0
+13.8,Product Manager,High School,"Machine Learning, Python, SQL",3,Contract,2843000.0,3282000.0
+7.9,Data Analyst,High School,"Data Analysis, FastAPI, React, TypeScript",4,Full-time,1352000.0,1686000.0
+11.3,Machine Learning Engineer,Master's,"AWS, Java, Python, TensorFlow",4,,3240000.0,4130000.0
+16.2,DevOps Engineer,PhD,"AWS, FastAPI, Kubernetes, Python, TensorFlow",5,Full-time,4448000.0,5476000.0
+19.5,Cloud Architect,Master's,"SQL, TypeScript",2,Full-time,4794000.0,5741000.0
+20.3,Cloud Architect,Bachelor's,"React, TypeScript",2,Full-time,3944000.0,5259000.0
+11.1,Product Manager,Bachelor's,"Machine Learning, Python",2,Full-time,2610000.0,3098000.0
+11.4,Product Manager,Bachelor's,"AWS, React",2,Part-time,1650000.0,1944000.0
+17.6,Cloud Architect,Bachelor's,"AWS, Data Analysis, Machine Learning, TypeScript",4,Full-time,3585000.0,4687000.0
+6.9,Product Manager,Bachelor's,"Kubernetes, SQL, TypeScript",3,Full-time,1960000.0,2269000.0
+18.4,QA Engineer,Bachelor's,"FastAPI, Java, React, TypeScript",4,Contract,3842000.0,4632000.0
+10.9,Data Scientist,Bachelor's,"AWS, Docker, Kubernetes, Machine Learning, SQL",5,Part-time,1714000.0,2027000.0
+2.5,Frontend Developer,Master's,"AWS, Docker, Python, React",4,Full-time,1339000.0,1523000.0
+1.6,Data Scientist,PhD,"Docker, FastAPI, React, SQL, TensorFlow",5,Remote,1366000.0,1729000.0
+18.5,Software Engineer,High School,"AWS, Java, Python, React, TensorFlow",5,Part-time,1800000.0,2160000.0
+1.2,Backend Developer,Bachelor's,"Docker, TensorFlow, TypeScript",3,Remote,825000.0,981000.0
+6.2,Machine Learning Engineer,Bachelor's,"Docker, Java, Kubernetes, SQL",4,Remote,1912000.0,2205000.0
+7.4,Backend Developer,Bachelor's,"AWS, Docker, FastAPI, Kubernetes",4,Remote,1979000.0,2280000.0
+3.8,Backend Developer,Bachelor's,"Data Analysis, FastAPI, TensorFlow",3,Contract,1310000.0,1564000.0
+,Product Manager,,"Java, TypeScript",2,Full-time,1757000.0,2239000.0
+16.3,QA Engineer,Master's,"Docker, Kubernetes, Python, SQL",4,Full-time,3925000.0,4315000.0
+0.3,Cloud Architect,Bachelor's,"AWS, FastAPI, Java, TensorFlow",4,Full-time,,1356000.0
+18.2,Frontend Developer,Master's,"Data Analysis, Kubernetes, SQL, TypeScript",4,Contract,4791000.0,5570000.0
+18.8,Frontend Developer,High School,"Docker, FastAPI, Machine Learning, SQL",4,Full-time,2776000.0,3630000.0
+8.2,Data Analyst,High School,"Docker, React",2,Remote,1322000.0,1712000.0
+3.4,Data Scientist,Bachelor's,"FastAPI, Python, TypeScript",3,Full-time,1211000.0,1323000.0
+13.2,DevOps Engineer,Bachelor's,"Kubernetes, React, SQL",3,Full-time,2531000.0,3399000.0
+2.6,Backend Developer,Bachelor's,"AWS, FastAPI, Python, React, TensorFlow",5,Full-time,1055000.0,1373000.0
+8.0,Data Scientist,PhD,"AWS, Kubernetes, React, TensorFlow, TypeScript",5,Full-time,2785000.0,3560000.0
+21.1,Product Manager,Bachelor's,"Data Analysis, Docker, TypeScript",3,Full-time,4500000.0,5283000.0
+21.9,Frontend Developer,Bachelor's,"Kubernetes, TypeScript",2,Full-time,3981000.0,5099000.0
+17.0,Data Scientist,Bachelor's,"AWS, Python, TypeScript",3,Contract,3418000.0,4512000.0
+6.8,Product Manager,Bachelor's,"Docker, Machine Learning, SQL, TensorFlow",4,Full-time,1810000.0,2398000.0
+15.1,Data Scientist,Bachelor's,"AWS, FastAPI, Machine Learning, React, SQL",5,Full-time,3520000.0,3845000.0
+15.5,Product Manager,Bachelor's,"AWS, Machine Learning, TensorFlow",3,Full-time,3709000.0,4235000.0
+8.5,Data Scientist,Master's,"FastAPI, Python, React, SQL",4,Full-time,2654000.0,3052000.0
+14.1,Backend Developer,Bachelor's,"Machine Learning, SQL",2,Full-time,2955000.0,3674000.0
+0.2,Cloud Architect,Bachelor's,"Docker, TensorFlow",2,Part-time,,529000.0
+4.6,Machine Learning Engineer,Master's,"Python, React, SQL, TensorFlow",4,Contract,2092000.0,2392000.0
+11.6,Data Analyst,Master's,"Python, SQL",2,Full-time,2783000.0,3252000.0
+3.6,Data Analyst,Bachelor's,"Kubernetes, Python, SQL, TensorFlow",4,Full-time,1263000.0,1385000.0
+3.6,QA Engineer,Bachelor's,"FastAPI, Machine Learning",2,Full-time,1030000.0,1269000.0
+18.4,Data Scientist,High School,"TensorFlow, TypeScript",2,Full-time,3414000.0,3796000.0
+21.8,Data Analyst,Bachelor's,"Python, SQL",2,Remote,3784000.0,5013000.0
+12.2,QA Engineer,High School,"Java, Machine Learning",2,Full-time,1785000.0,2368000.0
+18.5,Data Analyst,Master's,"AWS, Python, React, TypeScript",4,Remote,4751000.0,5187000.0
+21.8,Data Scientist,Bachelor's,"Docker, Java, SQL",3,Full-time,4374000.0,5060000.0
+3.1,Cloud Architect,Master's,"Data Analysis, Kubernetes, Machine Learning, TensorFlow",4,Full-time,1931000.0,2262000.0
+9.9,Data Scientist,High School,"FastAPI, Python",2,Full-time,1793000.0,2124000.0
+8.6,DevOps Engineer,Master's,"AWS, TypeScript",2,Full-time,2431000.0,2885000.0
+1.8,Backend Developer,Master's,"AWS, Docker, Python, TypeScript",4,Remote,1247000.0,1433000.0
+16.6,DevOps Engineer,Bachelor's,"Docker, Python, React, TensorFlow",4,Full-time,3386000.0,4000000.0
+9.5,DevOps Engineer,High School,"AWS, Data Analysis, Machine Learning, Python",4,Remote,1865000.0,2376000.0
+10.3,Software Engineer,,"Data Analysis, Machine Learning",2,Remote,1840000.0,2385000.0
+3.3,DevOps Engineer,Master's,"Docker, Machine Learning, Python, React, TypeScript",5,Full-time,1672000.0,1859000.0
+4.0,QA Engineer,Bachelor's,"SQL, TypeScript",2,Full-time,923000.0,1161000.0
+20.0,Backend Developer,Bachelor's,"Java, React, TensorFlow",3,Full-time,4292000.0,4743000.0
+1.0,Machine Learning Engineer,Bachelor's,"Kubernetes, Machine Learning, React",3,Full-time,949000.0,1273000.0
+5.1,QA Engineer,Master's,"Machine Learning, SQL, TensorFlow, TypeScript",4,Contract,1569000.0,2077000.0
+6.4,Software Engineer,Bachelor's,"Data Analysis, Docker, Python, SQL, TypeScript",5,Full-time,1537000.0,1848000.0
+10.8,Backend Developer,Bachelor's,"Data Analysis, React, TensorFlow",3,Remote,2553000.0,2879000.0
+12.9,DevOps Engineer,PhD,"Docker, Java, React, TensorFlow, TypeScript",5,Full-time,3746000.0,0.0
+10.9,Backend Developer,Bachelor's,"Docker, Java, Python, React, SQL",5,Full-time,2620000.0,2869000.0
+1.9,QA Engineer,Master's,"Kubernetes, SQL, TensorFlow",3,Part-time,590000.0,652000.0
+5.4,Backend Developer,High School,"Docker, FastAPI, Machine Learning, React, SQL",5,Full-time,1170000.0,1308000.0
+18.6,QA Engineer,Bachelor's,"AWS, Kubernetes, Python, React",4,Remote,3801000.0,4382000.0
+14.0,Software Engineer,Master's,"AWS, Java, TypeScript",3,Full-time,3723000.0,4058000.0
+14.3,Data Analyst,Master's,"Docker, Kubernetes, Machine Learning, React, TensorFlow",5,Remote,3739000.0,4562000.0
+14.7,DevOps Engineer,Master's,"FastAPI, Java, Kubernetes, Python, React",5,Contract,4102000.0,4840000.0
+16.8,Machine Learning Engineer,Bachelor's,"Python, SQL, TensorFlow, TypeScript",4,Remote,3882000.0,4507000.0
+1.3,Machine Learning Engineer,Bachelor's,"Data Analysis, Docker, Java, Python",4,Full-time,962000.0,1153000.0
+8.1,Data Analyst,Bachelor's,"AWS, Kubernetes, Python, SQL, TensorFlow",5,Contract,2265000.0,2501000.0
+11.9,Product Manager,Bachelor's,"Docker, Kubernetes, SQL, TypeScript",4,Full-time,2717000.0,3184000.0
+7.4,Product Manager,Bachelor's,"AWS, Java, React",3,Contract,1947000.0,2541000.0
+18.6,Software Engineer,Bachelor's,"Kubernetes, SQL, TensorFlow",3,Full-time,3648000.0,4530000.0
+10.6,DevOps Engineer,Bachelor's,"React, TypeScript",2,Full-time,2327000.0,2791000.0
+16.9,QA Engineer,Bachelor's,"Java, Kubernetes",2,Full-time,3293000.0,3822000.0
+18.7,Software Engineer,Bachelor's,"AWS, Data Analysis, React",3,Full-time,3337000.0,4447000.0
+11.1,Backend Developer,Bachelor's,"Data Analysis, Java, Kubernetes, Machine Learning, SQL",5,Full-time,2593000.0,3024000.0
+20.0,Backend Developer,Master's,"AWS, FastAPI, React, TypeScript",4,Contract,4737000.0,6040000.0
+12.9,Cloud Architect,Master's,"Java, SQL",2,Full-time,3186000.0,4228000.0
+18.7,Machine Learning Engineer,Bachelor's,"Docker, SQL, TensorFlow, TypeScript",4,Contract,3894000.0,5113000.0
+7.5,Backend Developer,Master's,"AWS, Docker, FastAPI",3,Full-time,2068000.0,2537000.0
+11.0,Data Analyst,Master's,"AWS, Data Analysis, Java, Machine Learning, TypeScript",5,Contract,2655000.0,3543000.0
+11.7,Software Engineer,Bachelor's,"Docker, FastAPI, Java, Python, TensorFlow",5,Contract,2507000.0,3272000.0
+2.3,Cloud Architect,Bachelor's,"Kubernetes, Python, SQL",3,Full-time,1182000.0,1552000.0
+8.8,Cloud Architect,High School,"Data Analysis, FastAPI, Machine Learning, Python",4,Part-time,1131000.0,1303000.0
+20.2,Data Analyst,High School,"AWS, Machine Learning",2,Remote,3012000.0,3859000.0
+13.9,Product Manager,Master's,"Docker, Machine Learning",2,Contract,4269000.0,4820000.0
+3.9,Data Analyst,PhD,"FastAPI, React, TypeScript",3,Full-time,1451000.0,1817000.0
+7.5,Data Analyst,High School,"Data Analysis, Docker, FastAPI, SQL, TypeScript",5,Full-time,1457000.0,1657000.0
+4.2,QA Engineer,Master's,"Data Analysis, Python, SQL",3,Contract,1467000.0,1685000.0
+0.5,Backend Developer,High School,"AWS, Kubernetes, Machine Learning, React",4,Full-time,,905000.0
+20.4,Backend Developer,Bachelor's,"Python, SQL, TypeScript",3,Contract,4353000.0,5093000.0
+9.9,Product Manager,Master's,"Data Analysis, Machine Learning",2,Full-time,2952000.0,3569000.0
+6.8,Data Scientist,Bachelor's,"AWS, Kubernetes, Python, TensorFlow, TypeScript",5,Contract,1981000.0,2469000.0
+13.2,Cloud Architect,High School,"Docker, TensorFlow",2,Full-time,2565000.0,3063000.0
+0.2,Data Analyst,Bachelor's,"Data Analysis, FastAPI, React",3,Full-time,,656000.0
+6.1,Product Manager,PhD,"FastAPI, Python, TypeScript",3,Remote,2566000.0,2969000.0
+15.5,Frontend Developer,Bachelor's,"AWS, Kubernetes, Machine Learning, SQL, TypeScript",5,Remote,3161000.0,4090000.0
+13.9,Frontend Developer,Bachelor's,"Data Analysis, FastAPI, Kubernetes, TensorFlow, TypeScript",5,Remote,3065000.0,3687000.0
+21.6,Backend Developer,Bachelor's,"Data Analysis, FastAPI, TensorFlow",3,Remote,4831000.0,5270000.0
+13.6,Product Manager,Bachelor's,"Kubernetes, Machine Learning, TensorFlow",3,Full-time,3331000.0,3662000.0
+10.5,Data Analyst,Bachelor's,"AWS, Docker, React, SQL, TensorFlow",5,Full-time,2297000.0,2690000.0
+16.8,Product Manager,Master's,"AWS, Python, TensorFlow",3,Full-time,4049000.0,5403000.0
+19.9,QA Engineer,Master's,"Machine Learning, Python, SQL, TensorFlow, TypeScript",5,Full-time,4047000.0,5456000.0
+15.9,QA Engineer,Master's,"Docker, Python",2,Full-time,3719000.0,4390000.0
+21.2,Data Analyst,Master's,"Data Analysis, Docker, Kubernetes",3,Remote,4658000.0,6047000.0
+17.2,Frontend Developer,Bachelor's,"FastAPI, Machine Learning, React, SQL, TensorFlow",5,Full-time,3879000.0,4258000.0
+19.1,DevOps Engineer,Bachelor's,"FastAPI, Kubernetes, SQL",3,Full-time,3950000.0,4482000.0
+2.5,Backend Developer,Bachelor's,"AWS, Machine Learning, Python",3,Full-time,919000.0,1177000.0
+16.1,Product Manager,Bachelor's,"FastAPI, React",2,Full-time,3602000.0,3955000.0
+9.7,Cloud Architect,PhD,"AWS, Kubernetes, TensorFlow",3,Full-time,3680000.0,4172000.0
+12.2,Frontend Developer,Master's,"AWS, Java, TypeScript",3,Part-time,1523000.0,1949000.0
+14.4,DevOps Engineer,PhD,"Docker, Java, Kubernetes, TypeScript",4,Full-time,4086000.0,4773000.0
+21.3,Software Engineer,Bachelor's,"AWS, FastAPI, React",3,Full-time,4214000.0,5000000.0
+21.7,Data Analyst,Bachelor's,"Data Analysis, Docker, Kubernetes, React, TypeScript",5,Remote,4530000.0,5330000.0
+6.3,Backend Developer,Bachelor's,"AWS, FastAPI, SQL, TensorFlow",4,Full-time,1816000.0,2087000.0
+16.1,Backend Developer,Bachelor's,"AWS, Kubernetes, React, TensorFlow, TypeScript",5,Part-time,2126000.0,2360000.0
+16.5,DevOps Engineer,Bachelor's,"Data Analysis, React, SQL, TypeScript",4,Full-time,3686000.0,4116000.0
+7.6,Machine Learning Engineer,Bachelor's,"Docker, FastAPI, Java, React, TensorFlow",5,Full-time,2171000.0,2657000.0
+2.7,DevOps Engineer,High School,"Data Analysis, Docker",2,Full-time,804000.0,1036000.0
+0.9,Data Analyst,PhD,"Python, React, TypeScript",3,Remote,836000.0,-50000.0
+17.1,Frontend Developer,Bachelor's,"Docker, Kubernetes, Machine Learning, React, TypeScript",5,Full-time,3153000.0,4098000.0
+10.8,Data Scientist,Bachelor's,"AWS, Data Analysis, FastAPI, React, SQL",5,Full-time,2413000.0,2955000.0
+21.7,Frontend Developer,Master's,"FastAPI, Java, Kubernetes, SQL",4,Full-time,5366000.0,5912000.0
+10.2,Data Scientist,Bachelor's,"AWS, Data Analysis, Machine Learning, React, SQL",5,Contract,2566000.0,3188000.0
+21.5,Frontend Developer,Master's,"AWS, SQL",2,Part-time,2687000.0,3412000.0
+9.1,Product Manager,,"Docker, TensorFlow",2,Full-time,2330000.0,3092000.0
+17.5,Data Scientist,High School,"Java, Python, SQL",3,Remote,3245000.0,3551000.0
+1.9,Data Analyst,Master's,"FastAPI, Kubernetes, Machine Learning, Python, SQL",5,Part-time,733000.0,817000.0
+12.2,Machine Learning Engineer,Master's,"Data Analysis, TypeScript",2,Full-time,3450000.0,3775000.0
+17.6,Cloud Architect,Master's,"Docker, Machine Learning",2,Full-time,4471000.0,5347000.0
+20.3,Data Analyst,Master's,"Docker, Machine Learning",2,Full-time,4141000.0,5451000.0
+18.1,Machine Learning Engineer,Master's,"Data Analysis, Docker, TypeScript",3,Remote,4873000.0,5626000.0
+0.8,DevOps Engineer,Bachelor's,"AWS, Kubernetes, SQL, TypeScript",4,Full-time,963000.0,1184000.0
+8.2,Data Scientist,Bachelor's,"Data Analysis, Kubernetes",2,Full-time,1845000.0,2477000.0
+1.1,Software Engineer,Master's,"Data Analysis, React",2,Full-time,945000.0,1193000.0
+2.4,QA Engineer,PhD,"AWS, Java, React, TensorFlow",4,Full-time,1136000.0,1533000.0
+14.9,Cloud Architect,Bachelor's,"AWS, Machine Learning, SQL",3,Contract,4123000.0,4605000.0
+15.7,Data Scientist,Master's,"AWS, Docker, Java, SQL, TensorFlow",5,Full-time,3839000.0,0.0
+17.0,Machine Learning Engineer,Bachelor's,"AWS, Docker, Java, SQL",4,Contract,3552000.0,4592000.0
+19.0,Data Scientist,Master's,"Docker, Java, Machine Learning, TensorFlow, TypeScript",5,Full-time,4148000.0,5528000.0
+16.3,Frontend Developer,PhD,"Data Analysis, Java, Machine Learning, Python, SQL",5,Full-time,4144000.0,5123000.0
+17.6,Machine Learning Engineer,Bachelor's,"AWS, Data Analysis",2,Full-time,3692000.0,4522000.0
+1.1,Frontend Developer,Bachelor's,"Python, React",2,Contract,676000.0,867000.0
+5.2,DevOps Engineer,Bachelor's,"FastAPI, Machine Learning, React, TensorFlow, TypeScript",5,Full-time,1459000.0,1918000.0
+13.7,Data Scientist,Bachelor's,"Data Analysis, Kubernetes",2,Full-time,2844000.0,3598000.0
+18.9,Cloud Architect,Bachelor's,"Data Analysis, TypeScript",2,Contract,3920000.0,5139000.0
+0.1,Data Analyst,High School,"React, TensorFlow",2,Full-time,,556000.0
+11.3,Data Analyst,Bachelor's,"AWS, Java, Machine Learning, Python",4,Full-time,2519000.0,2856000.0
+14.9,Data Scientist,Bachelor's,"Docker, FastAPI, Kubernetes, TensorFlow, TypeScript",5,Full-time,3421000.0,3860000.0
+0.7,Data Analyst,Bachelor's,"Data Analysis, Docker, FastAPI, Java, SQL",5,Remote,,856000.0
+8.8,Cloud Architect,Master's,"AWS, Docker, Machine Learning",3,Full-time,2927000.0,3312000.0
+19.7,Data Scientist,Master's,"Docker, Java, Python, TypeScript",4,Full-time,4679000.0,5652000.0
+14.8,Data Analyst,Master's,"FastAPI, TensorFlow",2,Full-time,3109000.0,4115000.0
+5.2,Frontend Developer,Master's,"Docker, Java, Machine Learning, Python, TypeScript",5,Full-time,1553000.0,2095000.0
+18.8,Data Analyst,Master's,"Docker, Java, Kubernetes, React",4,Full-time,4892000.0,5330000.0
+7.7,Backend Developer,Bachelor's,"Data Analysis, Python",2,Full-time,1641000.0,2034000.0
+18.8,Cloud Architect,Master's,"AWS, Machine Learning, TypeScript",3,Full-time,5108000.0,5773000.0
+6.6,Data Scientist,Bachelor's,"Python, React, TensorFlow, TypeScript",4,Full-time,1833000.0,2335000.0
+13.0,Frontend Developer,Bachelor's,"Java, Kubernetes, Python, SQL, TypeScript",5,Remote,3158000.0,3474000.0
+8.7,Machine Learning Engineer,Bachelor's,"AWS, Data Analysis, Java, Python, SQL",5,Full-time,2169000.0,2685000.0
+6.0,Machine Learning Engineer,Master's,"Python, SQL",2,Full-time,1908000.0,2473000.0
+19.5,Frontend Developer,Master's,"Data Analysis, Java, Kubernetes, TypeScript",4,Remote,4694000.0,5547000.0
+4.1,Frontend Developer,Bachelor's,"FastAPI, Machine Learning",2,Remote,1126000.0,1457000.0
+1.9,Data Scientist,Bachelor's,"Kubernetes, Machine Learning, Python",3,Part-time,463000.0,539000.0
+7.5,Data Analyst,Bachelor's,"FastAPI, Machine Learning",2,Full-time,1633000.0,2018000.0
+15.8,DevOps Engineer,Master's,"FastAPI, Java, Python",3,Full-time,3883000.0,4537000.0
+17.8,Cloud Architect,Master's,"AWS, Machine Learning, TypeScript",3,Full-time,4904000.0,5556000.0
+22.0,Data Analyst,Bachelor's,"AWS, Docker, Kubernetes, Machine Learning, Python",5,Full-time,4764000.0,5288000.0
+6.5,Data Scientist,Bachelor's,"Docker, TypeScript",2,Full-time,1614000.0,2112000.0
+9.0,Software Engineer,Bachelor's,"Machine Learning, TensorFlow, TypeScript",3,Full-time,2240000.0,2488000.0
+3.0,Backend Developer,Bachelor's,"AWS, Java, Machine Learning, Python",4,Full-time,979000.0,1317000.0
+12.6,Backend Developer,Master's,"Java, Python",2,Full-time,2890000.0,3529000.0
+21.9,Machine Learning Engineer,Master's,"Kubernetes, Machine Learning, React, TensorFlow, TypeScript",5,Full-time,4826000.0,6403000.0
+15.4,Data Analyst,Bachelor's,"AWS, FastAPI, React, SQL, TensorFlow",5,Full-time,3507000.0,3902000.0
+13.1,DevOps Engineer,Bachelor's,"AWS, Docker, Machine Learning, SQL",4,Contract,3325000.0,3811000.0
+8.6,Data Analyst,High School,"AWS, Docker, TensorFlow, TypeScript",4,Remote,1677000.0,2042000.0
+20.1,Data Scientist,Bachelor's,"AWS, Docker, FastAPI, Java, TensorFlow",5,Full-time,3913000.0,4985000.0
+10.9,Cloud Architect,Bachelor's,"Docker, Java, Machine Learning, React, TypeScript",5,Full-time,2814000.0,3254000.0
+3.0,Machine Learning Engineer,Bachelor's,"Java, Kubernetes, Python, React, TypeScript",5,Full-time,1375000.0,1703000.0
+8.0,Backend Developer,PhD,"AWS, Java, Machine Learning, SQL",4,Full-time,2607000.0,2997000.0
+1.5,Backend Developer,Bachelor's,"FastAPI, Kubernetes, Python, TypeScript",4,Contract,1012000.0,1150000.0
+4.4,Cloud Architect,Bachelor's,"AWS, Data Analysis, FastAPI, Machine Learning",4,Full-time,1657000.0,2176000.0
+0.4,Machine Learning Engineer,Bachelor's,"Data Analysis, Java, Machine Learning, React, TensorFlow",5,Full-time,,1194000.0
+10.0,Machine Learning Engineer,Bachelor's,"AWS, Java",2,Full-time,2506000.0,2827000.0
+14.0,Frontend Developer,Master's,"AWS, Machine Learning, Python, SQL, TensorFlow",5,Full-time,3490000.0,4190000.0
+7.6,Frontend Developer,Bachelor's,"Data Analysis, Java, Machine Learning, SQL",4,Full-time,1653000.0,2118000.0
+9.2,Data Scientist,Master's,"AWS, Data Analysis, React",3,Full-time,2687000.0,3143000.0
+21.1,Data Scientist,Master's,"Machine Learning, SQL",2,Remote,5135000.0,6358000.0
+16.5,Machine Learning Engineer,Bachelor's,"AWS, Machine Learning, React, SQL",4,Full-time,3805000.0,4216000.0
+11.9,Backend Developer,Master's,"Java, Machine Learning",2,Full-time,2583000.0,3391000.0
+6.3,Frontend Developer,PhD,"FastAPI, Machine Learning, Python",3,Full-time,1887000.0,2523000.0
+19.7,Frontend Developer,Bachelor's,"FastAPI, Machine Learning, Python, TypeScript",4,Full-time,4004000.0,4714000.0
+5.2,Data Analyst,High School,"AWS, Machine Learning, TensorFlow",3,Full-time,1107000.0,1399000.0
+7.2,Machine Learning Engineer,PhD,"Data Analysis, Java, Kubernetes, Python",4,Full-time,2614000.0,3217000.0
+20.0,QA Engineer,Master's,"Docker, Machine Learning, SQL",3,Contract,4991000.0,5876000.0
+,Data Analyst,Bachelor's,"AWS, Data Analysis, Python",3,Full-time,2462000.0,2824000.0
+16.3,Data Scientist,Bachelor's,"Data Analysis, Docker, Machine Learning, TensorFlow",4,Full-time,3686000.0,4112000.0
+13.0,Frontend Developer,Bachelor's,"Python, SQL",2,Full-time,2376000.0,3167000.0
+14.4,Data Scientist,Master's,"FastAPI, Python, TypeScript",3,Full-time,3818000.0,4348000.0
+6.6,Machine Learning Engineer,Bachelor's,"Data Analysis, Docker, FastAPI, Kubernetes",4,Full-time,1901000.0,2351000.0
+5.3,Frontend Developer,High School,"AWS, Docker, FastAPI",3,Remote,1078000.0,1438000.0
+7.1,Data Scientist,Master's,"AWS, Data Analysis, Docker, Kubernetes, Machine Learning",5,Full-time,2176000.0,2821000.0
+3.4,Software Engineer,PhD,"FastAPI, Kubernetes, SQL",3,Full-time,1397000.0,1886000.0
+19.2,Backend Developer,Master's,"Data Analysis, Java, TensorFlow, TypeScript",4,Part-time,2805000.0,3120000.0
+6.2,Data Analyst,Bachelor's,"Java, Machine Learning, Python, React, TypeScript",5,Full-time,1800000.0,1991000.0
+12.4,Frontend Developer,High School,"AWS, Java, Python, SQL",4,Full-time,2060000.0,2510000.0
+17.4,Cloud Architect,PhD,"Data Analysis, Docker, Python, SQL",4,Full-time,4494000.0,6005000.0
+17.2,Frontend Developer,PhD,"Docker, Kubernetes, Python",3,Part-time,2645000.0,3189000.0
+9.6,QA Engineer,Bachelor's,"Python, React, TypeScript",3,Full-time,2066000.0,2481000.0
+10.5,Machine Learning Engineer,Master's,"Docker, FastAPI, TypeScript",3,Contract,2976000.0,3814000.0
+21.9,DevOps Engineer,Bachelor's,"Kubernetes, Python, SQL, TensorFlow, TypeScript",5,Remote,4926000.0,5676000.0
+14.8,Data Analyst,Bachelor's,"AWS, Docker, React, SQL",4,Contract,2937000.0,3960000.0
+17.9,Software Engineer,Bachelor's,"Docker, Java, Machine Learning, SQL, TypeScript",5,Remote,3642000.0,4416000.0
+19.9,QA Engineer,Bachelor's,"AWS, Java, React, SQL, TensorFlow",5,Contract,4675000.0,5116000.0
+17.3,Frontend Developer,Bachelor's,"Data Analysis, SQL",2,Remote,3320000.0,4266000.0
+4.1,Backend Developer,Master's,"Data Analysis, FastAPI, Java, Machine Learning, Python",5,Contract,1789000.0,2092000.0
+12.4,Product Manager,Bachelor's,"Data Analysis, Docker, TensorFlow",3,Contract,3000000.0,3573000.0
+2.2,Product Manager,Bachelor's,"AWS, Docker, Kubernetes, Python, React",5,Contract,1346000.0,1661000.0
+14.4,Software Engineer,Bachelor's,"AWS, React",2,Remote,2741000.0,3672000.0
+21.0,Cloud Architect,Bachelor's,"Kubernetes, Machine Learning, SQL",3,Full-time,4683000.0,5410000.0
+11.3,Product Manager,Bachelor's,"Data Analysis, Docker, FastAPI, Kubernetes",4,Full-time,2302000.0,2995000.0
+9.5,QA Engineer,Bachelor's,"Java, Python, TypeScript",3,Full-time,1841000.0,2432000.0
+0.8,Backend Developer,Bachelor's,"AWS, Data Analysis, FastAPI, React, SQL",5,Remote,950000.0,1117000.0
+21.1,Product Manager,Master's,"Python, TensorFlow, TypeScript",3,Full-time,5149000.0,-50000.0
+2.3,Backend Developer,Master's,"AWS, Data Analysis, Python",3,Contract,1317000.0,1587000.0
+0.9,Cloud Architect,Bachelor's,"Java, Machine Learning, Python, React, SQL",5,Contract,1331000.0,1468000.0
+5.4,Cloud Architect,Master's,"AWS, FastAPI, TensorFlow, TypeScript",4,Remote,2193000.0,2687000.0
+1.4,QA Engineer,,"AWS, React, TensorFlow",3,,976000.0,1107000.0
+10.0,DevOps Engineer,Master's,"Docker, FastAPI, Java, Machine Learning, Python",5,Part-time,1669000.0,1880000.0
+11.4,Data Analyst,Master's,"Docker, Python, React, TensorFlow, TypeScript",5,Contract,2932000.0,3735000.0
+6.9,Frontend Developer,Master's,"React, SQL",2,Remote,1762000.0,2190000.0
+1.1,Backend Developer,Master's,"Java, Kubernetes, Python, React, TensorFlow",5,Remote,1314000.0,1468000.0
+2.5,Data Analyst,Master's,"Java, Machine Learning",2,Full-time,1055000.0,1313000.0
+8.5,Software Engineer,High School,"AWS, Java, Machine Learning, Python",4,Full-time,1645000.0,2158000.0
+1.3,Data Analyst,PhD,"Data Analysis, Java, Python",3,Full-time,896000.0,1117000.0
+15.4,Software Engineer,Bachelor's,"AWS, Data Analysis",2,Remote,3532000.0,3943000.0
+4.6,DevOps Engineer,Master's,"AWS, Java, Kubernetes, Machine Learning",4,Full-time,1767000.0,2010000.0
+6.6,Backend Developer,Bachelor's,"Data Analysis, TypeScript",2,Part-time,1068000.0,1180000.0
+8.7,Backend Developer,High School,"Java, Machine Learning",2,Contract,1842000.0,2217000.0
+9.2,Backend Developer,Bachelor's,"Java, Kubernetes, Machine Learning, SQL",4,Full-time,2365000.0,2623000.0
+0.0,Backend Developer,Bachelor's,"AWS, Data Analysis, React",3,Full-time,,777000.0
+2.5,Backend Developer,Bachelor's,"FastAPI, Kubernetes, Python, React, TensorFlow",5,Full-time,1139000.0,1328000.0
+19.0,Backend Developer,Bachelor's,"FastAPI, Kubernetes, React, TensorFlow",4,Remote,4108000.0,4751000.0
+0.0,DevOps Engineer,Bachelor's,"React, SQL",2,Full-time,,860000.0
+11.2,Data Analyst,Bachelor's,"AWS, Kubernetes, Machine Learning, React",4,Full-time,2352000.0,3030000.0
+10.8,DevOps Engineer,Bachelor's,"Python, SQL",2,Part-time,1236000.0,1489000.0
+7.3,Product Manager,PhD,"FastAPI, Java, TypeScript",3,Full-time,2892000.0,3333000.0
+,Cloud Architect,Bachelor's,"Java, Python, TensorFlow",3,Remote,2677000.0,3036000.0
+,QA Engineer,Bachelor's,"Java, Kubernetes, Python, TensorFlow",4,Full-time,3697000.0,4132000.0
+18.5,Data Scientist,Bachelor's,"Docker, Java, React, SQL, TypeScript",5,Full-time,4001000.0,4684000.0
+5.7,Data Analyst,Bachelor's,"Data Analysis, FastAPI, Machine Learning, Python, SQL",5,Full-time,1376000.0,1752000.0
+7.1,Machine Learning Engineer,Bachelor's,"Docker, FastAPI, Java, SQL",4,Full-time,1899000.0,2389000.0
+5.3,Data Scientist,Master's,"Java, Python, TensorFlow",3,Full-time,1708000.0,2098000.0
+10.6,Data Analyst,PhD,"AWS, Java",2,Contract,3209000.0,3564000.0
+15.0,Software Engineer,Bachelor's,"Kubernetes, React, TypeScript",3,Full-time,3164000.0,3784000.0
+5.0,Cloud Architect,Master's,"AWS, FastAPI, Java, React",4,Full-time,1941000.0,2597000.0
+7.3,Data Analyst,High School,"Java, Machine Learning, React, SQL, TensorFlow",5,,1787000.0,1953000.0
+20.5,QA Engineer,Bachelor's,"Data Analysis, FastAPI, Python, React, TypeScript",5,Full-time,3512000.0,4708000.0
+1.1,Product Manager,Bachelor's,"Data Analysis, Docker, Python",3,Remote,1102000.0,1325000.0
+10.1,Cloud Architect,High School,"AWS, Data Analysis, Docker, Kubernetes",4,Full-time,2375000.0,2754000.0
+15.7,Data Scientist,Master's,"React, SQL",2,Remote,3794000.0,4883000.0
+3.3,Cloud Architect,Master's,"Docker, FastAPI, Python",3,Full-time,1602000.0,2021000.0
+1.0,Data Scientist,Master's,"Java, Kubernetes, SQL, TypeScript",4,Full-time,1094000.0,1386000.0
+3.0,Frontend Developer,Bachelor's,"Kubernetes, React, SQL",3,Full-time,1073000.0,1238000.0
+20.2,Data Scientist,Master's,"AWS, Kubernetes, TensorFlow, TypeScript",4,Full-time,4673000.0,5981000.0
+0.2,Backend Developer,Bachelor's,"Data Analysis, Java, React",3,Contract,,922000.0
+4.1,Data Analyst,High School,"FastAPI, Java, Machine Learning, Python, SQL",5,Full-time,870000.0,1093000.0
+0.7,Machine Learning Engineer,Bachelor's,"Java, Python, TensorFlow, TypeScript",4,Full-time,,1241000.0
+2.4,Cloud Architect,Master's,"AWS, FastAPI, Java, Kubernetes, React",5,Part-time,993000.0,1267000.0
+,Product Manager,PhD,"Data Analysis, Kubernetes, TypeScript",3,Full-time,4050000.0,4828000.0
+5.3,Product Manager,High School,"AWS, Machine Learning, React, TensorFlow",4,Remote,1715000.0,1866000.0
+12.5,QA Engineer,Bachelor's,"Data Analysis, Python, TensorFlow",3,Remote,2522000.0,3048000.0
+13.0,Backend Developer,Master's,"FastAPI, Java, Machine Learning, Python, React",5,Part-time,1947000.0,2358000.0
+18.7,Frontend Developer,Master's,"Data Analysis, TensorFlow",2,Contract,4130000.0,5405000.0
+0.1,QA Engineer,Bachelor's,"AWS, Docker, Java",3,Contract,,813000.0
+18.8,DevOps Engineer,Master's,"Docker, FastAPI, Machine Learning",3,Full-time,4350000.0,5287000.0
+13.6,Product Manager,Master's,"FastAPI, TensorFlow",2,Part-time,1849000.0,2414000.0
+3.6,Machine Learning Engineer,Master's,"Data Analysis, FastAPI, Java",3,Full-time,1325000.0,1784000.0
+17.0,Machine Learning Engineer,Bachelor's,"Data Analysis, Docker, Python, TypeScript",4,Contract,3737000.0,4630000.0
+18.8,Data Scientist,PhD,"Machine Learning, Python, React, TensorFlow",4,Remote,5199000.0,6732000.0
+5.6,Machine Learning Engineer,High School,"AWS, Java, Machine Learning, TypeScript",4,Full-time,1486000.0,1708000.0
+20.2,Data Scientist,Master's,"Data Analysis, Docker, FastAPI, TensorFlow, TypeScript",5,Contract,5980000.0,6520000.0
+,Data Analyst,High School,"FastAPI, React, SQL, TensorFlow",4,Remote,1785000.0,2086000.0
+13.3,Software Engineer,Bachelor's,"Docker, React",2,Full-time,2668000.0,3075000.0
+21.7,Product Manager,High School,"AWS, FastAPI, Machine Learning, React, SQL",5,Full-time,3320000.0,4374000.0
+8.0,QA Engineer,Bachelor's,"AWS, Data Analysis, Kubernetes, React, SQL",5,Remote,1832000.0,2317000.0
+17.9,Data Analyst,Bachelor's,"AWS, Docker, Java, SQL, TensorFlow",5,Remote,4073000.0,4439000.0
+7.0,Backend Developer,Bachelor's,"FastAPI, Machine Learning, React, TensorFlow",4,Full-time,1905000.0,2243000.0
+17.6,Software Engineer,Bachelor's,"Data Analysis, Kubernetes, Machine Learning, TensorFlow",4,Full-time,3813000.0,4285000.0
+,Cloud Architect,Bachelor's,"FastAPI, Java, Python, TensorFlow",4,Part-time,1685000.0,2103000.0
+4.8,Software Engineer,Master's,"Data Analysis, FastAPI, Java, Machine Learning, TensorFlow",5,Full-time,1806000.0,2279000.0
+9.1,Product Manager,Master's,"Kubernetes, Python, SQL, TypeScript",4,Full-time,2724000.0,3377000.0
+7.0,Product Manager,Master's,"Docker, Kubernetes, TensorFlow",3,Full-time,2273000.0,2827000.0
+1.7,Data Scientist,Bachelor's,"AWS, Docker, FastAPI, Kubernetes, React",5,Full-time,1155000.0,1452000.0
+0.7,Data Analyst,Bachelor's,"Java, Kubernetes",2,Full-time,,737000.0
+7.6,Data Scientist,Master's,"Docker, Python",2,Part-time,1091000.0,1320000.0
+0.4,Machine Learning Engineer,Bachelor's,"AWS, FastAPI, SQL, TensorFlow",4,Full-time,,1041000.0
+3.6,Cloud Architect,Bachelor's,"AWS, Docker, Python, TypeScript",4,Contract,1640000.0,2112000.0
+16.0,QA Engineer,PhD,"Data Analysis, Machine Learning, TensorFlow",3,Full-time,3939000.0,4957000.0
+15.6,Machine Learning Engineer,PhD,"Docker, Java, Python, React",4,Full-time,4273000.0,5267000.0
+16.2,QA Engineer,Bachelor's,"Docker, FastAPI, Kubernetes, TensorFlow",4,Full-time,2906000.0,3762000.0
+7.0,QA Engineer,Master's,"Docker, Machine Learning, Python, React",4,Full-time,1868000.0,2146000.0
+19.6,Data Analyst,Bachelor's,"Docker, FastAPI, Kubernetes, TypeScript",4,Full-time,3398000.0,4544000.0
+13.1,Data Scientist,Master's,"Docker, Machine Learning, SQL",3,Full-time,3709000.0,4083000.0
+2.8,Machine Learning Engineer,High School,"Docker, FastAPI, Kubernetes, SQL",4,Full-time,1223000.0,1432000.0
+3.2,Product Manager,Bachelor's,"FastAPI, SQL",2,Full-time,1224000.0,1554000.0
+15.2,QA Engineer,Master's,"AWS, Machine Learning",2,Part-time,1957000.0,2540000.0
+3.8,Cloud Architect,Bachelor's,"Machine Learning, SQL, TypeScript",3,Full-time,1520000.0,1909000.0
+11.2,Backend Developer,Master's,"AWS, React",2,,2633000.0,3382000.0
+21.8,Machine Learning Engineer,Bachelor's,"Docker, FastAPI, React",3,Contract,5175000.0,5708000.0
+0.1,QA Engineer,Master's,"AWS, Docker, Machine Learning",3,Full-time,,900000.0
+0.4,Machine Learning Engineer,Master's,"Python, SQL",2,Full-time,,1190000.0
+21.8,Frontend Developer,Bachelor's,"Kubernetes, SQL, TensorFlow",3,Full-time,4363000.0,5170000.0
+12.9,QA Engineer,Master's,"AWS, FastAPI, Machine Learning",3,Full-time,3230000.0,3710000.0
+2.8,DevOps Engineer,Bachelor's,"React, SQL",2,Full-time,1210000.0,1315000.0
+19.7,Machine Learning Engineer,Bachelor's,"Kubernetes, React, SQL",3,Full-time,4489000.0,4980000.0
+19.4,Software Engineer,Bachelor's,"AWS, Python, React, TensorFlow",4,Full-time,3822000.0,4582000.0
+11.8,Backend Developer,Master's,"AWS, Docker, Java, React, SQL",5,Full-time,2773000.0,3734000.0
+13.7,QA Engineer,Master's,"AWS, FastAPI, Kubernetes, SQL, TypeScript",5,Part-time,1862000.0,2169000.0
+6.0,Backend Developer,,"AWS, Kubernetes, TensorFlow",3,Contract,2022000.0,2451000.0
+1.1,Product Manager,Master's,"Data Analysis, Docker, Java, SQL, TensorFlow",5,Contract,1388000.0,1699000.0
+13.1,Machine Learning Engineer,,"AWS, Data Analysis, Java, Machine Learning, React",5,Full-time,4209000.0,4855000.0
+6.5,Data Analyst,Bachelor's,"Docker, Java, Machine Learning, Python, TypeScript",5,Full-time,1423000.0,1912000.0
+14.6,Data Analyst,PhD,"Data Analysis, Python, React, TensorFlow, TypeScript",5,Full-time,3724000.0,4573000.0
+18.4,Product Manager,Bachelor's,"Data Analysis, FastAPI, Machine Learning, Python, React",5,Part-time,2030000.0,2632000.0
+0.4,Data Analyst,Bachelor's,"FastAPI, SQL, TypeScript",3,Full-time,,687000.0
+13.1,DevOps Engineer,Bachelor's,"Docker, Java, Kubernetes, Python",4,Full-time,2969000.0,3403000.0
+5.1,Frontend Developer,Bachelor's,"AWS, Data Analysis, FastAPI, React",4,Full-time,1403000.0,1560000.0
+19.2,Data Analyst,Bachelor's,"Docker, FastAPI, Python, React, TypeScript",5,Remote,3982000.0,4493000.0
+5.6,Cloud Architect,Bachelor's,"Data Analysis, Docker, FastAPI, React, TensorFlow",5,Full-time,1890000.0,2242000.0
+13.4,Cloud Architect,Bachelor's,"FastAPI, Java, React, SQL, TensorFlow",5,Full-time,3065000.0,3778000.0
+12.2,Machine Learning Engineer,Bachelor's,"FastAPI, Java, SQL",3,Full-time,2522000.0,3235000.0
+8.7,Product Manager,Master's,"Data Analysis, SQL, TensorFlow",3,Full-time,2589000.0,3103000.0
+14.9,Software Engineer,Master's,"Data Analysis, Kubernetes, Machine Learning",3,Full-time,3506000.0,4404000.0
+16.0,DevOps Engineer,Bachelor's,"AWS, Data Analysis, Docker, Java, SQL",5,Full-time,3101000.0,4025000.0
+12.5,DevOps Engineer,Bachelor's,"Java, Machine Learning, TypeScript",3,Full-time,2615000.0,3112000.0
+16.7,Frontend Developer,Bachelor's,"FastAPI, TypeScript",2,Part-time,1900000.0,2186000.0
+,QA Engineer,Bachelor's,"AWS, Data Analysis, FastAPI, Java, SQL",5,Full-time,4238000.0,5089000.0
+9.2,Cloud Architect,Master's,"SQL, TypeScript",2,Contract,2667000.0,3492000.0
+11.3,Software Engineer,Bachelor's,"AWS, Java, SQL",3,Full-time,2535000.0,2954000.0
+0.3,Machine Learning Engineer,Master's,"FastAPI, Python",2,Part-time,,630000.0
+17.5,Machine Learning Engineer,Master's,"Data Analysis, FastAPI, Machine Learning",3,Full-time,4698000.0,5283000.0
+11.4,Cloud Architect,Bachelor's,"Java, Python, SQL",3,Part-time,1554000.0,1873000.0
+9.0,DevOps Engineer,Master's,"Machine Learning, TensorFlow",2,Full-time,2346000.0,3093000.0
+2.1,Data Analyst,Bachelor's,"Machine Learning, Python, React, SQL, TypeScript",5,Remote,992000.0,1161000.0
+19.6,Cloud Architect,Master's,"AWS, FastAPI, Machine Learning, TypeScript",4,Full-time,5081000.0,5916000.0
+8.7,Data Analyst,Master's,"Machine Learning, Python, React",3,Contract,2694000.0,2945000.0
+15.0,Software Engineer,Master's,"Docker, FastAPI, Machine Learning, React, SQL",5,,2013000.0,2574000.0
+3.3,Data Scientist,Master's,"Data Analysis, Java, Machine Learning",3,Full-time,1682000.0,1914000.0
+21.2,Frontend Developer,Master's,"Data Analysis, React, TypeScript",3,Full-time,4987000.0,5634000.0
+3.9,Frontend Developer,PhD,"Machine Learning, TensorFlow, TypeScript",3,Full-time,1566000.0,1979000.0
+4.4,Data Analyst,Bachelor's,"AWS, TypeScript",2,Full-time,1256000.0,1379000.0
+18.9,Data Scientist,Master's,"AWS, Data Analysis, FastAPI, Kubernetes, Python",5,Full-time,4419000.0,5491000.0
+20.1,Frontend Developer,Master's,"FastAPI, Python",2,Full-time,4162000.0,5244000.0
+4.7,Machine Learning Engineer,Bachelor's,"FastAPI, Java, TypeScript",3,Full-time,1728000.0,1931000.0
+10.3,Data Scientist,PhD,"Docker, FastAPI, Java, Kubernetes, TensorFlow",5,Full-time,3261000.0,3984000.0
+16.1,Data Scientist,Bachelor's,"Docker, FastAPI, Machine Learning, TensorFlow, TypeScript",5,Contract,3775000.0,4507000.0
+19.3,Data Scientist,Bachelor's,"Docker, Kubernetes",2,Full-time,3642000.0,4574000.0
+8.3,DevOps Engineer,Bachelor's,"Data Analysis, Docker, SQL, TensorFlow",4,Part-time,1204000.0,1543000.0
+11.4,Backend Developer,Bachelor's,"Data Analysis, FastAPI, Kubernetes, React, SQL",5,Full-time,2254000.0,2955000.0
+,Backend Developer,Master's,"Data Analysis, Java, React, TypeScript",4,Full-time,3703000.0,4662000.0
+16.1,Backend Developer,Bachelor's,"AWS, Docker, FastAPI, TensorFlow",4,Full-time,3667000.0,4025000.0
+17.2,Data Analyst,Bachelor's,"Docker, React",2,Part-time,1972000.0,2438000.0
+12.5,Cloud Architect,Bachelor's,"Data Analysis, Docker, Python, TensorFlow",4,Full-time,2731000.0,3597000.0
+2.3,DevOps Engineer,Bachelor's,"FastAPI, Machine Learning",2,Remote,1126000.0,1262000.0
+19.9,Product Manager,Master's,"AWS, Docker, FastAPI, Java, Kubernetes",5,Full-time,4712000.0,-50000.0
+19.0,Data Analyst,Master's,"AWS, Java, Python, React",4,Full-time,4532000.0,5254000.0
+17.6,Product Manager,High School,"Docker, FastAPI, Python, React, TensorFlow",5,Full-time,2975000.0,3976000.0
+2.2,Data Scientist,Bachelor's,"Kubernetes, Python",2,Full-time,1151000.0,1295000.0
+4.5,QA Engineer,Bachelor's,"Python, TypeScript",2,Full-time,940000.0,1229000.0
+16.4,Data Scientist,Master's,"AWS, FastAPI, Java",3,Full-time,4378000.0,4834000.0
+0.5,Backend Developer,Bachelor's,"Java, TensorFlow, TypeScript",3,Full-time,,922000.0
+,Product Manager,Bachelor's,"Data Analysis, Kubernetes, Machine Learning, SQL, TypeScript",5,Full-time,4481000.0,5498000.0
+8.3,Backend Developer,Bachelor's,"AWS, Docker, SQL, TensorFlow",4,Full-time,1942000.0,2352000.0
+15.8,Machine Learning Engineer,Bachelor's,"Data Analysis, FastAPI, SQL, TypeScript",4,Remote,3164000.0,4230000.0
+19.5,QA Engineer,Bachelor's,"Data Analysis, FastAPI, SQL",3,Full-time,3656000.0,4552000.0
+8.7,Software Engineer,Bachelor's,"Machine Learning, React, SQL, TensorFlow, TypeScript",5,Full-time,2239000.0,2705000.0
+7.0,Machine Learning Engineer,Master's,"Data Analysis, Docker, FastAPI, Java",4,Remote,2262000.0,2837000.0
+13.4,QA Engineer,Master's,"Data Analysis, Machine Learning, React, TensorFlow",4,Full-time,3015000.0,3934000.0
+12.8,Data Analyst,Bachelor's,"Kubernetes, TypeScript",2,Full-time,2565000.0,3176000.0
+9.0,Software Engineer,Master's,"Docker, TensorFlow, TypeScript",3,Part-time,1289000.0,1698000.0
+13.2,Data Analyst,Master's,"AWS, FastAPI, Java, SQL, TensorFlow",5,Remote,3718000.0,4117000.0
+20.6,QA Engineer,Bachelor's,"AWS, TensorFlow",2,Part-time,2507000.0,2783000.0
+10.3,Software Engineer,Bachelor's,"Java, Machine Learning, React",3,Full-time,2275000.0,2739000.0
+4.3,Backend Developer,Bachelor's,"FastAPI, Python",2,Remote,1441000.0,1602000.0
+8.3,Backend Developer,Master's,"Kubernetes, Machine Learning, Python, TensorFlow",4,Full-time,2203000.0,2826000.0
+8.7,Data Scientist,Bachelor's,"AWS, Data Analysis, Docker, Kubernetes, TensorFlow",5,Remote,2111000.0,2792000.0
+2.9,Machine Learning Engineer,Master's,"Data Analysis, React",2,Contract,1379000.0,1749000.0
+3.6,Data Scientist,Bachelor's,"Docker, Kubernetes, Python, SQL",4,Remote,1501000.0,1673000.0
+15.1,Data Scientist,Bachelor's,"FastAPI, Kubernetes, Machine Learning, React",4,Full-time,3049000.0,3918000.0
+7.5,Backend Developer,PhD,"SQL, TensorFlow",2,Full-time,2094000.0,2799000.0
+,Backend Developer,Bachelor's,"Docker, Java",2,Part-time,2458000.0,2911000.0
+5.4,Machine Learning Engineer,Master's,"AWS, Data Analysis, Machine Learning, Python",4,Full-time,2007000.0,2561000.0
+2.2,Machine Learning Engineer,PhD,"React, TensorFlow",2,Full-time,1793000.0,1969000.0
+16.6,Data Scientist,Master's,"Machine Learning, Python, React, SQL",4,Remote,4262000.0,5362000.0
+19.4,Data Analyst,Bachelor's,"FastAPI, Java, SQL, TensorFlow",4,Full-time,3228000.0,4362000.0
+6.1,Machine Learning Engineer,Master's,"Docker, Machine Learning, Python, React, SQL",5,Full-time,1946000.0,2568000.0
+4.4,QA Engineer,High School,"AWS, Data Analysis, Java, Kubernetes",4,Full-time,1134000.0,1329000.0
+4.1,DevOps Engineer,Bachelor's,"SQL, TypeScript",2,Full-time,1285000.0,1499000.0
+11.5,Cloud Architect,Master's,"FastAPI, Java, Kubernetes, React, TypeScript",5,Full-time,3284000.0,4025000.0
+10.3,Product Manager,Master's,"AWS, Java, Python, React, TensorFlow",5,Full-time,3269000.0,3773000.0
+5.7,Machine Learning Engineer,Bachelor's,"AWS, Data Analysis, FastAPI, React, TypeScript",5,Contract,1982000.0,2382000.0
+1.0,Product Manager,Bachelor's,"Java, Machine Learning, Python, TensorFlow",4,Part-time,469000.0,596000.0
+10.6,Machine Learning Engineer,Master's,"Docker, SQL, TensorFlow",3,Full-time,2590000.0,3492000.0
+21.1,Data Scientist,Master's,"FastAPI, Machine Learning, React",3,Full-time,4436000.0,5990000.0
+14.4,Machine Learning Engineer,Bachelor's,"Machine Learning, TypeScript",2,Part-time,1811000.0,2090000.0
+10.9,Machine Learning Engineer,Master's,"AWS, Docker, Java, Kubernetes, TensorFlow",5,Contract,3692000.0,4269000.0
+2.4,Data Scientist,,"TensorFlow, TypeScript",2,Remote,1043000.0,1389000.0
+5.6,Software Engineer,Bachelor's,"Machine Learning, React, SQL",3,Full-time,1667000.0,1885000.0
+6.5,QA Engineer,Master's,"Docker, Kubernetes",2,Contract,1968000.0,2290000.0
+16.8,DevOps Engineer,PhD,"FastAPI, TensorFlow",2,Full-time,4847000.0,5551000.0
+19.3,Backend Developer,Bachelor's,"AWS, FastAPI, Kubernetes, Machine Learning, TensorFlow",5,Full-time,4103000.0,4701000.0
+19.8,QA Engineer,Bachelor's,"Data Analysis, Java",2,Remote,3505000.0,4665000.0
+21.7,Machine Learning Engineer,Bachelor's,"AWS, Machine Learning, TensorFlow",3,Full-time,4677000.0,0.0
+21.6,Backend Developer,Master's,"AWS, Machine Learning, SQL, TypeScript",4,Full-time,4906000.0,6131000.0
+21.0,Cloud Architect,Bachelor's,"React, TensorFlow",2,Full-time,4673000.0,5306000.0
+1.6,Product Manager,Bachelor's,"Docker, TensorFlow",2,Full-time,1119000.0,1391000.0
+3.0,Frontend Developer,PhD,"Docker, React, SQL, TensorFlow",4,Full-time,1330000.0,1675000.0
+6.7,Machine Learning Engineer,High School,"Docker, Java, Kubernetes, TensorFlow, TypeScript",5,Part-time,889000.0,1136000.0
+12.2,Software Engineer,Bachelor's,"AWS, FastAPI, SQL",3,Full-time,2368000.0,2973000.0
+2.1,Software Engineer,Bachelor's,"Docker, Machine Learning",2,Full-time,897000.0,1198000.0
+18.6,Data Scientist,Master's,"FastAPI, Kubernetes, TensorFlow",3,Remote,4253000.0,5695000.0
+13.6,Data Analyst,Bachelor's,"Data Analysis, Python, SQL, TensorFlow",4,,2963000.0,3359000.0
+11.9,Product Manager,Bachelor's,"Docker, Java, React",3,Remote,3002000.0,3321000.0
+3.6,Backend Developer,Bachelor's,"Java, Machine Learning, React, TypeScript",4,Full-time,1343000.0,1553000.0
+5.6,Data Analyst,Master's,"Docker, Java, Machine Learning, TensorFlow",4,Full-time,1869000.0,2077000.0
+3.5,Data Scientist,Master's,"Docker, Java, Python, React, TypeScript",5,Full-time,1520000.0,1882000.0
+18.7,Machine Learning Engineer,Bachelor's,"AWS, Docker, FastAPI, TensorFlow",4,Contract,4564000.0,5124000.0
+12.9,Frontend Developer,Bachelor's,"SQL, TypeScript",2,Full-time,2284000.0,3037000.0
+16.2,QA Engineer,Master's,"Docker, Machine Learning, React",3,Remote,3560000.0,4483000.0
+6.5,Product Manager,High School,"Docker, React, TensorFlow",3,Full-time,1558000.0,1888000.0
+8.2,Cloud Architect,Bachelor's,"Docker, Python, TypeScript",3,Full-time,2377000.0,2694000.0
+8.9,Machine Learning Engineer,Bachelor's,"AWS, FastAPI, TypeScript",3,Full-time,2469000.0,2853000.0
+16.7,Cloud Architect,Bachelor's,"Java, Kubernetes, Python",3,Full-time,3649000.0,4300000.0
+17.0,Software Engineer,Bachelor's,"Kubernetes, Machine Learning, Python",3,Full-time,3177000.0,4106000.0
+4.5,Machine Learning Engineer,Bachelor's,"AWS, FastAPI, Python, SQL, TypeScript",5,Full-time,1663000.0,1903000.0
+20.7,DevOps Engineer,Bachelor's,"Data Analysis, Python, SQL",3,Full-time,3775000.0,5044000.0
+2.7,Software Engineer,Bachelor's,"Java, Kubernetes, React, TensorFlow",4,Full-time,1334000.0,1550000.0
+19.7,Cloud Architect,Master's,"FastAPI, Java, Python",3,Full-time,4727000.0,5772000.0
+2.2,Cloud Architect,Bachelor's,"AWS, React, SQL, TypeScript",4,Full-time,1131000.0,1458000.0
+5.8,DevOps Engineer,Bachelor's,"Data Analysis, FastAPI, Kubernetes",3,Full-time,1782000.0,1979000.0
+18.6,Frontend Developer,Master's,"Java, SQL",2,Full-time,4170000.0,5025000.0
+3.9,Software Engineer,Bachelor's,"AWS, Python, React, TensorFlow",4,Full-time,1261000.0,1586000.0
+9.1,Product Manager,Master's,"AWS, Docker, Python, TensorFlow, TypeScript",5,Full-time,3038000.0,3405000.0
+9.9,DevOps Engineer,Bachelor's,"AWS, Docker, FastAPI, Python, React",5,Full-time,2022000.0,2692000.0
+5.4,Data Analyst,Master's,"Java, Machine Learning",2,Remote,1751000.0,2006000.0
+15.6,Product Manager,Bachelor's,"AWS, Data Analysis, FastAPI, Java",4,Full-time,3509000.0,4153000.0
+18.7,Data Scientist,Bachelor's,"Data Analysis, Python, React, SQL, TypeScript",5,Full-time,3467000.0,4422000.0
+19.2,Data Scientist,Bachelor's,"AWS, Kubernetes, React, SQL",4,Remote,4156000.0,4889000.0
+7.5,Data Analyst,High School,"AWS, Data Analysis, Kubernetes",3,Full-time,1601000.0,1786000.0
+11.7,Data Scientist,Bachelor's,"Docker, Java, Kubernetes",3,Full-time,2554000.0,3072000.0
+5.5,QA Engineer,Master's,"Docker, Machine Learning, Python",3,Remote,1894000.0,2186000.0
+5.4,Data Scientist,Master's,"Java, Kubernetes, Python, React",4,Remote,1792000.0,2406000.0
+3.5,Data Analyst,Bachelor's,"Data Analysis, FastAPI, Java, SQL",4,Part-time,487000.0,578000.0
+20.7,QA Engineer,Master's,"Java, Kubernetes, Machine Learning, React",4,Full-time,4748000.0,5469000.0
+19.5,Backend Developer,Master's,"React, SQL",2,Full-time,4407000.0,5492000.0
+17.1,Software Engineer,Master's,"AWS, SQL",2,Remote,4605000.0,5031000.0
+11.4,Cloud Architect,Master's,"Data Analysis, FastAPI, Python, TensorFlow, TypeScript",5,Remote,3687000.0,4165000.0
+10.8,Data Scientist,Master's,"Data Analysis, SQL",2,Full-time,2658000.0,3406000.0
+11.7,DevOps Engineer,Bachelor's,"Machine Learning, Python, React, TypeScript",4,Full-time,2321000.0,2978000.0
+11.8,QA Engineer,Master's,"Java, Python, TensorFlow, TypeScript",4,Full-time,2662000.0,3402000.0
+9.6,Data Analyst,Master's,"Machine Learning, TensorFlow",2,,2305000.0,2857000.0
+2.9,Software Engineer,Bachelor's,"AWS, Kubernetes, SQL, TensorFlow",4,Part-time,681000.0,841000.0
+2.8,Cloud Architect,Bachelor's,"Data Analysis, SQL",2,Full-time,1301000.0,1549000.0
+20.9,Data Scientist,High School,"AWS, Docker, Python, React",4,Full-time,3251000.0,4200000.0
+10.6,Data Analyst,PhD,"Data Analysis, Java, Machine Learning, Python, TensorFlow",5,Full-time,3092000.0,3643000.0
+21.0,Product Manager,Bachelor's,"AWS, Docker, Java, TypeScript",4,Full-time,4144000.0,5207000.0
+3.6,Machine Learning Engineer,Master's,"FastAPI, Python",2,Full-time,1549000.0,1762000.0
+12.2,Backend Developer,Master's,"AWS, Docker, FastAPI",3,Full-time,2625000.0,3532000.0
+4.6,Data Scientist,PhD,"AWS, Data Analysis, Python, SQL",4,Full-time,1796000.0,2216000.0
+5.6,QA Engineer,Bachelor's,"Data Analysis, Python, TensorFlow",3,Remote,1331000.0,1588000.0
+0.7,Machine Learning Engineer,Master's,"AWS, React, TypeScript",3,Full-time,,1413000.0
+2.6,Frontend Developer,Master's,"Docker, Machine Learning, TensorFlow",3,Full-time,1484000.0,1669000.0
+20.2,DevOps Engineer,High School,"AWS, FastAPI, Java, React, TensorFlow",5,Full-time,3387000.0,4087000.0
+7.1,Product Manager,Master's,"Python, React, SQL, TensorFlow, TypeScript",5,Full-time,2438000.0,2791000.0
+13.4,DevOps Engineer,Bachelor's,"Docker, Java, TensorFlow",3,Full-time,3029000.0,3512000.0
+10.2,DevOps Engineer,Master's,"Data Analysis, Docker, Kubernetes, React, SQL",5,Full-time,3059000.0,3563000.0
+8.8,DevOps Engineer,Bachelor's,"AWS, Data Analysis, Docker, FastAPI, TypeScript",5,Full-time,2164000.0,2494000.0
+11.7,Cloud Architect,Bachelor's,"Data Analysis, React",2,Full-time,2844000.0,3396000.0
+4.1,Frontend Developer,Bachelor's,"Docker, Java, Machine Learning, Python",4,Part-time,686000.0,795000.0
+21.7,Cloud Architect,Bachelor's,"Data Analysis, FastAPI, Kubernetes, Machine Learning, TensorFlow",5,Full-time,4333000.0,5559000.0
+18.0,Data Analyst,Bachelor's,"AWS, FastAPI, Kubernetes, Machine Learning, Python",5,Full-time,3540000.0,4326000.0
+16.3,QA Engineer,Master's,"Docker, SQL",2,Full-time,4088000.0,4455000.0
+10.3,QA Engineer,Bachelor's,"Data Analysis, FastAPI, Kubernetes, React, SQL",5,Full-time,1980000.0,2663000.0
+3.4,Data Analyst,Bachelor's,"AWS, Data Analysis, Docker, TensorFlow",4,Full-time,1123000.0,1432000.0
+20.3,Machine Learning Engineer,Master's,"AWS, Docker, FastAPI, React",4,Full-time,5119000.0,5819000.0
+7.5,Data Analyst,Master's,"Docker, Kubernetes, Python, React",4,Full-time,1856000.0,2362000.0
+1.1,Data Analyst,Bachelor's,"FastAPI, Java, Machine Learning, TensorFlow",4,Full-time,719000.0,968000.0
+7.5,Machine Learning Engineer,PhD,"AWS, Docker, Java, TypeScript",4,Remote,2910000.0,3421000.0
+17.5,Product Manager,Bachelor's,"AWS, Data Analysis, Docker, Kubernetes",4,Remote,4234000.0,4773000.0
+13.7,Machine Learning Engineer,Master's,"Python, React, TypeScript",3,Remote,3501000.0,4401000.0
+16.5,DevOps Engineer,High School,"AWS, Kubernetes, Machine Learning, React",4,Full-time,2940000.0,3466000.0
+17.5,Data Analyst,Master's,"Data Analysis, Kubernetes, React",3,Full-time,3738000.0,4825000.0
+4.7,Data Scientist,PhD,"Java, TypeScript",2,Full-time,1972000.0,2172000.0
+20.3,Frontend Developer,Master's,"Docker, TypeScript",2,Full-time,4662000.0,5535000.0
+9.6,Data Analyst,Bachelor's,"AWS, Docker, Java, Python, TensorFlow",5,Full-time,2132000.0,2602000.0
+14.1,Backend Developer,Master's,"Data Analysis, Kubernetes, Python, React",4,Full-time,3475000.0,4283000.0
+0.1,QA Engineer,Bachelor's,"FastAPI, Machine Learning, React, TypeScript",4,Full-time,,679000.0
+21.9,Software Engineer,Master's,"Docker, Machine Learning",2,Full-time,5543000.0,6112000.0
+6.2,Data Analyst,Master's,"AWS, FastAPI, Java, Kubernetes, Machine Learning",5,Full-time,1897000.0,2282000.0
+1.4,Cloud Architect,PhD,"Data Analysis, Kubernetes, React, TypeScript",4,Part-time,763000.0,0.0
+10.1,QA Engineer,Bachelor's,"Data Analysis, FastAPI, Machine Learning",3,Full-time,2083000.0,2432000.0
+2.8,Data Scientist,High School,"AWS, Data Analysis, Docker, SQL, TypeScript",5,Remote,1051000.0,1264000.0
+3.4,QA Engineer,Bachelor's,"Docker, Python, React, TensorFlow",4,Full-time,940000.0,1231000.0
+13.9,Frontend Developer,Bachelor's,"AWS, Java",2,Full-time,2664000.0,3348000.0
+8.6,Frontend Developer,Bachelor's,"Data Analysis, Docker, FastAPI, React, TensorFlow",5,Full-time,1910000.0,2315000.0
+20.3,Frontend Developer,Bachelor's,"Docker, FastAPI",2,Full-time,3312000.0,4457000.0
+7.0,Product Manager,Master's,"Java, React",2,Full-time,2014000.0,2613000.0
+16.0,Product Manager,Bachelor's,"FastAPI, React, TensorFlow",3,Full-time,3295000.0,4037000.0
+10.1,Backend Developer,Bachelor's,"AWS, Data Analysis, Kubernetes, Python",4,Full-time,2367000.0,2782000.0
+14.5,Software Engineer,High School,"Docker, Machine Learning, Python, React",4,Full-time,2272000.0,2989000.0
+13.2,QA Engineer,Master's,"Data Analysis, Machine Learning, TensorFlow, TypeScript",4,Full-time,3087000.0,3780000.0
+10.4,Machine Learning Engineer,Master's,"Kubernetes, Python, TensorFlow",3,Remote,2687000.0,3627000.0
+20.9,Software Engineer,High School,"FastAPI, Kubernetes, TensorFlow",3,Full-time,3240000.0,4096000.0
+7.5,DevOps Engineer,High School,"Kubernetes, SQL",2,Full-time,1633000.0,2058000.0
+3.9,Backend Developer,Bachelor's,"Data Analysis, FastAPI, React, TensorFlow",4,Full-time,1420000.0,1570000.0
+14.9,Product Manager,Bachelor's,"Data Analysis, Machine Learning, TensorFlow",3,Full-time,3297000.0,4042000.0
+18.6,Cloud Architect,Bachelor's,"Machine Learning, TensorFlow",2,Full-time,3899000.0,4822000.0
+0.9,Software Engineer,Bachelor's,"Docker, FastAPI, Machine Learning",3,Full-time,750000.0,881000.0
+9.9,Machine Learning Engineer,PhD,"AWS, Data Analysis, FastAPI, Java, TypeScript",5,Part-time,1744000.0,2337000.0
+19.6,DevOps Engineer,Bachelor's,"Data Analysis, Java, Python",3,Full-time,3377000.0,4472000.0
+16.5,Data Analyst,Master's,"Data Analysis, Java, React, SQL, TensorFlow",5,Full-time,3607000.0,4569000.0
+21.8,Product Manager,High School,"AWS, SQL",2,Full-time,4089000.0,4538000.0
+11.7,Frontend Developer,PhD,"AWS, Docker, Kubernetes, SQL, TensorFlow",5,Remote,3321000.0,4282000.0
+14.5,Product Manager,PhD,"Docker, Java, TensorFlow, TypeScript",4,Contract,4749000.0,5394000.0
+6.7,QA Engineer,Master's,"Data Analysis, Kubernetes, Python, SQL, TypeScript",5,Remote,1833000.0,2376000.0
+20.8,Backend Developer,Bachelor's,"AWS, Java, Python, React, TensorFlow",5,Part-time,2463000.0,2888000.0
+8.1,Cloud Architect,Bachelor's,"AWS, Data Analysis, FastAPI, TypeScript",4,Part-time,1222000.0,1422000.0
+16.2,Data Analyst,Master's,"Java, Machine Learning, TypeScript",3,Full-time,3902000.0,4501000.0
+8.9,Frontend Developer,Master's,"AWS, Java, Kubernetes, React, SQL",5,Remote,2753000.0,3075000.0
+12.4,Machine Learning Engineer,Bachelor's,"Java, React, SQL",3,Full-time,2567000.0,3308000.0
+15.8,Data Analyst,Bachelor's,"AWS, Java, TypeScript",3,Full-time,2952000.0,3756000.0
+11.2,Machine Learning Engineer,Bachelor's,"Data Analysis, React, TensorFlow",3,Full-time,2552000.0,3027000.0
+20.0,Frontend Developer,Master's,"Data Analysis, FastAPI, Machine Learning, Python, React",5,Full-time,4991000.0,5606000.0
+9.2,Machine Learning Engineer,Master's,"React, SQL",2,Full-time,2346000.0,3120000.0
+14.2,Product Manager,Master's,"AWS, Kubernetes, Machine Learning, Python, TensorFlow",5,Full-time,3976000.0,4860000.0
+7.5,Machine Learning Engineer,Master's,"FastAPI, Java",2,Full-time,2388000.0,2650000.0
+9.0,Product Manager,Bachelor's,"Kubernetes, Machine Learning",2,Contract,2318000.0,3093000.0
+9.7,QA Engineer,Bachelor's,"Machine Learning, React, SQL",3,Full-time,2139000.0,2498000.0
+2.8,Cloud Architect,High School,"Kubernetes, TensorFlow",2,Contract,1288000.0,1508000.0
+2.0,QA Engineer,Master's,"Docker, Java, Kubernetes, Python, SQL",5,Full-time,921000.0,1224000.0
+14.7,Software Engineer,Bachelor's,"Kubernetes, Machine Learning, Python",3,Contract,3231000.0,3781000.0
+14.4,Backend Developer,Bachelor's,"Java, Python, TensorFlow, TypeScript",4,Full-time,2951000.0,3594000.0
+14.6,Machine Learning Engineer,Bachelor's,"AWS, Docker, FastAPI, Python, SQL",5,Remote,3364000.0,4107000.0
+0.4,QA Engineer,Bachelor's,"FastAPI, Java",2,Full-time,,577000.0
+7.2,Data Analyst,Bachelor's,"Docker, React",2,Full-time,1639000.0,2044000.0
+4.4,Frontend Developer,Bachelor's,"React, TensorFlow",2,Full-time,1313000.0,1529000.0
+17.1,DevOps Engineer,High School,"Data Analysis, Python",2,Full-time,2708000.0,3360000.0
+18.9,Product Manager,Master's,"FastAPI, Kubernetes, Machine Learning, React, TensorFlow",5,Full-time,4570000.0,5929000.0
+5.4,Backend Developer,Bachelor's,"AWS, Kubernetes, SQL",3,Part-time,836000.0,951000.0
+14.7,Backend Developer,Bachelor's,"Data Analysis, Docker, Java, React, TypeScript",5,Remote,3186000.0,3770000.0
+2.8,Software Engineer,Bachelor's,"Data Analysis, Kubernetes, Machine Learning, React, TypeScript",5,Part-time,638000.0,859000.0
+6.1,Backend Developer,Master's,"AWS, Machine Learning, React, TensorFlow",4,Full-time,2091000.0,2493000.0
+3.1,Frontend Developer,Bachelor's,"Docker, SQL",2,Full-time,865000.0,1125000.0
+6.2,Cloud Architect,Master's,"AWS, Data Analysis, FastAPI, Kubernetes, SQL",5,Contract,2789000.0,3080000.0
+14.8,Cloud Architect,PhD,"Data Analysis, Docker, Java, Python, TensorFlow",5,Contract,4361000.0,5807000.0
+20.0,Data Analyst,Master's,"AWS, Docker, FastAPI, Java",4,Full-time,4618000.0,5452000.0
+4.5,Software Engineer,Bachelor's,"Kubernetes, Python",2,Remote,1610000.0,1783000.0
+11.9,Cloud Architect,Master's,"Data Analysis, Docker, SQL",3,Full-time,3092000.0,3741000.0
+15.4,Frontend Developer,Bachelor's,"Data Analysis, Kubernetes",2,Contract,3213000.0,3928000.0
+21.0,Backend Developer,Bachelor's,"Java, Kubernetes",2,Remote,4354000.0,5078000.0
+13.4,QA Engineer,Bachelor's,"Java, Machine Learning, Python, React, SQL",5,Part-time,1658000.0,1993000.0
+5.6,Cloud Architect,Bachelor's,"Machine Learning, SQL",2,Full-time,1717000.0,2284000.0
+13.8,Software Engineer,Bachelor's,"Java, Python, React, SQL, TensorFlow",5,Full-time,3017000.0,3472000.0
+7.1,Frontend Developer,Bachelor's,"Machine Learning, TensorFlow",2,Full-time,1690000.0,2105000.0
+21.5,Data Analyst,Bachelor's,"AWS, FastAPI",2,Contract,4729000.0,5376000.0
+8.8,DevOps Engineer,Bachelor's,"Data Analysis, FastAPI, Kubernetes",3,Full-time,2309000.0,2531000.0
+15.1,Machine Learning Engineer,Bachelor's,"Python, TensorFlow, TypeScript",3,Part-time,1856000.0,2249000.0
+0.5,DevOps Engineer,PhD,"AWS, Docker, Kubernetes, React, TypeScript",5,Remote,,1455000.0
+8.8,Cloud Architect,High School,"FastAPI, Machine Learning, React, SQL",4,Full-time,1821000.0,2323000.0
+19.3,Machine Learning Engineer,Master's,"FastAPI, Kubernetes, SQL",3,Full-time,4899000.0,5793000.0
+13.4,Data Analyst,Bachelor's,"AWS, Data Analysis, Python, TensorFlow",4,Full-time,2746000.0,3268000.0
+9.8,Data Analyst,High School,"Docker, SQL",2,Full-time,1843000.0,-50000.0
+20.6,Cloud Architect,Bachelor's,"Machine Learning, Python, TensorFlow, TypeScript",4,Full-time,4833000.0,5328000.0
+18.8,Machine Learning Engineer,Bachelor's,"AWS, Kubernetes, TensorFlow, TypeScript",4,Full-time,4318000.0,4915000.0
+7.1,Machine Learning Engineer,Bachelor's,"Docker, Kubernetes",2,Full-time,1814000.0,2237000.0
+12.0,DevOps Engineer,Bachelor's,"Java, Kubernetes, TypeScript",3,Full-time,2878000.0,3252000.0
+10.8,DevOps Engineer,Bachelor's,"Data Analysis, Docker, FastAPI, Kubernetes, TypeScript",5,Full-time,2327000.0,2907000.0
+13.9,Backend Developer,Bachelor's,"Data Analysis, FastAPI, Machine Learning, Python, React",5,Full-time,3131000.0,3535000.0
+7.4,Data Analyst,High School,"Docker, SQL, TypeScript",3,Full-time,1398000.0,1639000.0
+5.4,Data Analyst,Bachelor's,"Java, Kubernetes, Python, TensorFlow",4,Full-time,1317000.0,1707000.0
+20.1,Machine Learning Engineer,Bachelor's,"Kubernetes, Python, TensorFlow",3,Full-time,4114000.0,5153000.0
+20.3,Data Analyst,Bachelor's,"Docker, Kubernetes, Machine Learning",3,Part-time,2230000.0,2647000.0
+18.6,Machine Learning Engineer,Bachelor's,"Java, React",2,Full-time,3707000.0,4542000.0
+21.5,Backend Developer,Bachelor's,"Data Analysis, Java, Python, SQL",4,Full-time,4457000.0,5024000.0
+16.4,Software Engineer,Bachelor's,"Docker, Machine Learning, TensorFlow, TypeScript",4,,3764000.0,4281000.0
+16.8,Frontend Developer,High School,"Docker, Java, Machine Learning, TypeScript",4,Full-time,2651000.0,3368000.0
+16.8,QA Engineer,PhD,"AWS, Docker",2,Full-time,4436000.0,5042000.0
+10.6,Backend Developer,Bachelor's,"FastAPI, Java, Kubernetes, React, TensorFlow",5,Full-time,2460000.0,2958000.0
+10.0,Data Analyst,Bachelor's,"Java, TensorFlow",2,Full-time,1950000.0,2385000.0
+5.3,Data Scientist,Bachelor's,"Java, Kubernetes",2,Full-time,1553000.0,1828000.0
+14.2,Product Manager,PhD,"Data Analysis, FastAPI, Python",3,Contract,3968000.0,5187000.0
+6.4,Frontend Developer,Master's,"Docker, TypeScript",2,Contract,1672000.0,2225000.0
+5.7,Data Analyst,Master's,"Java, Kubernetes",2,Full-time,1635000.0,1922000.0
+12.9,QA Engineer,PhD,"AWS, Data Analysis",2,Full-time,3569000.0,4035000.0
+9.0,DevOps Engineer,Bachelor's,"FastAPI, Kubernetes, Machine Learning, React, TensorFlow",5,Full-time,2026000.0,2594000.0
+4.8,Data Scientist,PhD,"Docker, FastAPI, TensorFlow",3,Full-time,1761000.0,2339000.0
+18.0,Backend Developer,Bachelor's,"Data Analysis, FastAPI, TypeScript",3,Full-time,3694000.0,4238000.0
+18.9,Data Scientist,Master's,"Data Analysis, Docker, FastAPI, Java, Python",5,Part-time,2850000.0,3176000.0
+3.7,Backend Developer,Bachelor's,"Data Analysis, FastAPI, Python, SQL",4,Remote,1187000.0,1452000.0
+0.2,Software Engineer,Bachelor's,"AWS, FastAPI, Java, TypeScript",4,Full-time,,1012000.0
+7.4,Product Manager,PhD,"AWS, Kubernetes, SQL",3,Part-time,1583000.0,1743000.0
+17.5,Frontend Developer,Bachelor's,"AWS, Machine Learning",2,Full-time,3598000.0,4097000.0
+18.5,Machine Learning Engineer,,"AWS, React, SQL, TensorFlow, TypeScript",5,Full-time,4807000.0,6202000.0
+3.0,Software Engineer,Bachelor's,"AWS, Java, Kubernetes, SQL, TypeScript",5,Remote,1161000.0,1516000.0
+17.0,Cloud Architect,Master's,"Data Analysis, Java, Python",3,Full-time,4339000.0,5370000.0
+2.5,Cloud Architect,PhD,"Data Analysis, FastAPI, Machine Learning, TensorFlow",4,Part-time,1172000.0,1360000.0
+,Cloud Architect,High School,"SQL, TypeScript",2,Part-time,1023000.0,1163000.0
+22.0,Software Engineer,PhD,"FastAPI, Machine Learning, Python, SQL",4,Remote,6002000.0,7326000.0
+4.2,Frontend Developer,Bachelor's,"Docker, Kubernetes",2,Full-time,1237000.0,1466000.0
+3.4,QA Engineer,,"AWS, Kubernetes, Machine Learning, React, TypeScript",5,Full-time,1514000.0,1755000.0
+9.3,DevOps Engineer,Bachelor's,"Data Analysis, Python, TensorFlow",3,Contract,2022000.0,2691000.0
+13.6,Data Scientist,Bachelor's,"Python, React, TensorFlow",3,Contract,3391000.0,3993000.0
+20.5,Data Scientist,Master's,"AWS, Java",2,Full-time,4618000.0,5819000.0
+21.6,Machine Learning Engineer,Bachelor's,"FastAPI, Java, Machine Learning, TypeScript",4,Contract,4812000.0,5633000.0
+1.5,QA Engineer,Bachelor's,"Java, Kubernetes, Machine Learning, SQL, TypeScript",5,Full-time,777000.0,1032000.0
+3.0,Data Scientist,Bachelor's,"AWS, Data Analysis, TypeScript",3,Full-time,1399000.0,1553000.0
+17.4,QA Engineer,Master's,"Data Analysis, Docker, FastAPI, SQL, TypeScript",5,Remote,3957000.0,4973000.0
+6.0,Product Manager,High School,"Docker, FastAPI, Java, SQL, TypeScript",5,Full-time,1611000.0,1810000.0
+19.5,QA Engineer,Master's,"Machine Learning, TensorFlow",2,Full-time,4893000.0,5342000.0
+14.6,Cloud Architect,PhD,"AWS, Java, Machine Learning, Python, React",5,Remote,4527000.0,5674000.0
+2.5,Frontend Developer,High School,"React, SQL, TypeScript",3,Contract,746000.0,841000.0
+18.3,Cloud Architect,Bachelor's,"AWS, Data Analysis, Machine Learning",3,Remote,3917000.0,5011000.0
+3.9,Data Scientist,Master's,"Docker, Kubernetes, Machine Learning, TypeScript",4,Full-time,1652000.0,2015000.0
+9.3,Machine Learning Engineer,High School,"Docker, Java, Kubernetes, Machine Learning, Python",5,Remote,1969000.0,2571000.0
+12.1,Machine Learning Engineer,Bachelor's,"Java, React",2,Full-time,2607000.0,3307000.0
+11.0,Data Scientist,Master's,"Java, Machine Learning, TensorFlow",3,Full-time,3146000.0,3588000.0
+15.1,Software Engineer,Bachelor's,"AWS, Data Analysis, React",3,Full-time,3110000.0,3765000.0
+14.4,Data Scientist,Bachelor's,"Machine Learning, React",2,Contract,3430000.0,3959000.0
+21.8,Data Scientist,Master's,"FastAPI, Java, React, TensorFlow, TypeScript",5,Remote,5638000.0,6407000.0
+22.0,Frontend Developer,Bachelor's,"AWS, FastAPI",2,Contract,4494000.0,5274000.0
+11.4,Software Engineer,Bachelor's,"FastAPI, Java, Machine Learning, TypeScript",4,Full-time,2257000.0,3028000.0
+2.1,Software Engineer,Bachelor's,"Data Analysis, Java, Kubernetes, Machine Learning, TypeScript",5,Full-time,909000.0,1199000.0
+16.0,QA Engineer,Master's,"Data Analysis, Java, Kubernetes, Machine Learning, TensorFlow",5,Full-time,3997000.0,4525000.0
+21.5,Software Engineer,Master's,"FastAPI, TypeScript",2,Full-time,5075000.0,5792000.0
+7.0,Software Engineer,Bachelor's,"AWS, Java, React, TypeScript",4,Full-time,1822000.0,2160000.0
+10.1,Software Engineer,Bachelor's,"FastAPI, Java, Python, SQL, TypeScript",5,Full-time,2426000.0,2772000.0
+9.3,Data Scientist,Bachelor's,"Data Analysis, Docker, Machine Learning, TypeScript",4,Remote,2371000.0,2902000.0
+1.1,DevOps Engineer,Bachelor's,"Python, SQL, TypeScript",3,Part-time,386000.0,434000.0
+14.8,Cloud Architect,High School,"Docker, Kubernetes, React, TypeScript",4,Contract,3159000.0,3539000.0
+7.8,Data Analyst,PhD,"Data Analysis, React, TensorFlow, TypeScript",4,Full-time,2283000.0,2733000.0
+17.3,DevOps Engineer,Bachelor's,"FastAPI, Kubernetes",2,Full-time,3835000.0,4275000.0
+18.3,Software Engineer,Master's,"AWS, Kubernetes, Machine Learning, Python, TypeScript",5,Full-time,4813000.0,5246000.0
+18.1,Data Analyst,Bachelor's,"AWS, Kubernetes",2,Full-time,3254000.0,4169000.0
+9.2,Software Engineer,Bachelor's,"Data Analysis, Machine Learning, React, TensorFlow, TypeScript",5,Full-time,1989000.0,2617000.0
+7.1,Product Manager,Bachelor's,"SQL, TensorFlow, TypeScript",3,Full-time,2059000.0,2425000.0
+16.5,Backend Developer,Bachelor's,"Docker, FastAPI",2,Full-time,3487000.0,3907000.0
+17.6,Cloud Architect,Master's,"Java, Machine Learning",2,Part-time,2577000.0,3168000.0
+10.8,Frontend Developer,PhD,"FastAPI, Java, React, TensorFlow",4,Full-time,3147000.0,3657000.0
+19.6,Product Manager,Master's,"Data Analysis, Docker, Java, Machine Learning, TensorFlow",5,Full-time,5079000.0,6039000.0
+3.2,Backend Developer,Bachelor's,"FastAPI, Machine Learning",2,Full-time,1198000.0,1428000.0
+19.3,DevOps Engineer,Master's,"Python, React, TypeScript",3,Full-time,4726000.0,5483000.0
+2.1,QA Engineer,Bachelor's,"Python, SQL, TensorFlow",3,Full-time,886000.0,1083000.0
+3.4,Data Analyst,Master's,"Java, Python",2,Full-time,1237000.0,1603000.0
+11.7,Backend Developer,Bachelor's,"Kubernetes, SQL",2,Full-time,2414000.0,3043000.0
+1.5,Backend Developer,Bachelor's,"Data Analysis, FastAPI, Kubernetes, Python",4,Full-time,960000.0,1093000.0
+1.2,Data Analyst,Bachelor's,"Java, Machine Learning, Python, TensorFlow",4,Remote,874000.0,1039000.0
+0.0,Frontend Developer,High School,"Kubernetes, Python",2,Full-time,,680000.0
+9.6,Data Scientist,Bachelor's,"Data Analysis, FastAPI, Kubernetes",3,Full-time,2060000.0,2761000.0
+17.0,Backend Developer,Master's,"Data Analysis, Kubernetes, Machine Learning, TensorFlow",4,Full-time,4601000.0,5014000.0
+0.8,Software Engineer,Master's,"FastAPI, React, SQL, TensorFlow, TypeScript",5,Full-time,1153000.0,1326000.0
+14.3,Data Scientist,PhD,"AWS, FastAPI, React, TensorFlow",4,Full-time,4468000.0,5078000.0
+18.1,Backend Developer,Bachelor's,"AWS, Data Analysis, Kubernetes, Machine Learning, Python",5,Remote,3955000.0,4745000.0
+3.7,Data Analyst,Bachelor's,"Java, Python, SQL, TypeScript",4,Full-time,1061000.0,1223000.0
+3.2,Data Analyst,Bachelor's,"React, TensorFlow",2,Full-time,1059000.0,1346000.0
+18.9,Machine Learning Engineer,Bachelor's,"Docker, Kubernetes, SQL, TensorFlow, TypeScript",5,Full-time,3991000.0,4958000.0
+18.1,Backend Developer,Bachelor's,"Data Analysis, Java, Python, React, TypeScript",5,Full-time,3746000.0,4307000.0
+11.9,Data Scientist,Bachelor's,"Docker, FastAPI, Machine Learning, React, SQL",5,Full-time,2968000.0,3264000.0
+18.0,Data Analyst,Bachelor's,"AWS, FastAPI, Java, Python, TensorFlow",5,Full-time,3200000.0,4295000.0
+2.0,Machine Learning Engineer,Bachelor's,"Data Analysis, FastAPI, Machine Learning, Python, React",5,Full-time,1229000.0,1398000.0
+8.7,Data Analyst,Bachelor's,"AWS, FastAPI, React, SQL",4,Remote,1979000.0,2386000.0
+16.2,Cloud Architect,Master's,"FastAPI, Java, Python, React, TensorFlow",5,Part-time,2329000.0,2853000.0
+5.7,Product Manager,Bachelor's,"FastAPI, Machine Learning, TensorFlow",3,Remote,1773000.0,2226000.0
+16.6,Frontend Developer,PhD,"Data Analysis, Java",2,Full-time,4363000.0,5058000.0
+11.1,QA Engineer,Bachelor's,"Data Analysis, Machine Learning, Python, React, SQL",5,Contract,2621000.0,3062000.0
+16.5,Product Manager,Master's,"Machine Learning, React",2,Full-time,4535000.0,5089000.0
+10.2,Product Manager,Master's,"AWS, SQL, TensorFlow",3,Full-time,3316000.0,3655000.0
+8.1,Cloud Architect,Master's,"Data Analysis, Docker, SQL",3,Remote,2523000.0,3262000.0
+4.8,Cloud Architect,Master's,"AWS, FastAPI, Java",3,Part-time,1042000.0,1338000.0
+4.6,Software Engineer,Master's,"Docker, React",2,Remote,1449000.0,1696000.0
+16.5,Cloud Architect,Master's,"Kubernetes, Python, SQL, TypeScript",4,Part-time,2398000.0,3056000.0
+2.6,Data Analyst,Bachelor's,"FastAPI, Kubernetes, TensorFlow",3,Full-time,1129000.0,1277000.0
+1.9,Machine Learning Engineer,Bachelor's,"AWS, Java, SQL, TensorFlow",4,Part-time,715000.0,959000.0
+3.9,Frontend Developer,Master's,"Python, SQL, TensorFlow",3,Full-time,1293000.0,1584000.0
+3.9,Data Analyst,High School,"AWS, Docker, TensorFlow, TypeScript",4,Remote,996000.0,1299000.0
+18.1,Machine Learning Engineer,Bachelor's,"Data Analysis, Kubernetes, React, SQL, TensorFlow",5,Contract,4448000.0,4945000.0
+8.8,Backend Developer,High School,"AWS, FastAPI, Java",3,Full-time,1672000.0,1913000.0
+21.8,Product Manager,Bachelor's,"Docker, Java, Machine Learning, React, TypeScript",5,Full-time,4469000.0,5425000.0
+3.0,Product Manager,Bachelor's,"AWS, Docker, FastAPI",3,Full-time,1113000.0,1415000.0
+14.4,QA Engineer,Master's,"Java, React",2,Full-time,3496000.0,4005000.0
+9.9,Data Scientist,Master's,"AWS, Docker, Machine Learning, React, SQL",5,Full-time,2561000.0,3436000.0
+8.6,Machine Learning Engineer,Master's,"Docker, Java, Python, React",4,Part-time,1554000.0,1710000.0
+19.3,QA Engineer,Bachelor's,"AWS, Python, TensorFlow",3,Full-time,3648000.0,4373000.0
+21.5,DevOps Engineer,Bachelor's,"Data Analysis, Docker",2,Contract,4217000.0,5502000.0
+19.2,Machine Learning Engineer,Bachelor's,"FastAPI, Java, TensorFlow, TypeScript",4,Full-time,3667000.0,4744000.0
+4.2,Machine Learning Engineer,Bachelor's,"FastAPI, Java, SQL, TypeScript",4,Full-time,1640000.0,1804000.0
+4.9,Frontend Developer,Master's,"Java, Machine Learning, React, SQL, TensorFlow",5,Full-time,1469000.0,1937000.0
+14.4,DevOps Engineer,Bachelor's,"Data Analysis, Docker, Kubernetes, React, SQL",5,Remote,3278000.0,3907000.0
+6.4,Machine Learning Engineer,PhD,"Data Analysis, TensorFlow, TypeScript",3,Full-time,2343000.0,2957000.0
+16.2,Product Manager,Bachelor's,"Python, React",2,Full-time,3146000.0,4027000.0
+4.8,Cloud Architect,Master's,"AWS, FastAPI, Java",3,Part-time,1042000.0,1338000.0
+19.9,Product Manager,Master's,"AWS, Docker, FastAPI, Java, Kubernetes",5,Full-time,4712000.0,-50000.0
+15.4,Software Engineer,High School,"AWS, Java, Python, React",4,Full-time,2754000.0,3194000.0
+13.9,QA Engineer,Bachelor's,"AWS, Data Analysis, FastAPI, Kubernetes, SQL",5,Full-time,2922000.0,3372000.0
+3.1,Backend Developer,Bachelor's,"Docker, Java, React, TensorFlow, TypeScript",5,Full-time,1183000.0,1556000.0
+14.6,Cloud Architect,PhD,"AWS, Java, Machine Learning, Python, React",5,Remote,4527000.0,5674000.0
+11.8,Frontend Developer,Bachelor's,"Docker, Kubernetes, Machine Learning, TypeScript",4,Contract,2818000.0,3196000.0
+7.1,Product Manager,Master's,"Python, React, SQL, TensorFlow, TypeScript",5,Full-time,2438000.0,2791000.0
+14.3,Machine Learning Engineer,Bachelor's,"FastAPI, Python",2,Full-time,3157000.0,3580000.0
+10.3,Data Scientist,PhD,"Docker, FastAPI, Java, Kubernetes, TensorFlow",5,Full-time,3261000.0,3984000.0
+1.1,Product Manager,Master's,"Data Analysis, Docker, Java, SQL, TensorFlow",5,Contract,1388000.0,1699000.0
+18.3,DevOps Engineer,Bachelor's,"Docker, Kubernetes, Python, TypeScript",4,Contract,4102000.0,4911000.0
+3.1,Data Scientist,Master's,"SQL, TypeScript",2,Full-time,1161000.0,1441000.0
+21.2,Frontend Developer,Master's,"Data Analysis, React, TypeScript",3,Full-time,4987000.0,5634000.0
+18.2,Machine Learning Engineer,Bachelor's,"Machine Learning, SQL, TypeScript",3,Remote,3750000.0,4720000.0
+6.4,Cloud Architect,Bachelor's,"Docker, Machine Learning",2,Remote,1856000.0,2395000.0
+13.2,DevOps Engineer,Bachelor's,"Kubernetes, React, SQL",3,Full-time,2531000.0,3399000.0
+0.2,Backend Developer,Bachelor's,"Data Analysis, Java, React",3,Contract,,922000.0
+9.2,Cloud Architect,Master's,"SQL, TypeScript",2,Contract,2667000.0,3492000.0
+1.1,QA Engineer,Bachelor's,"Docker, SQL, TensorFlow, TypeScript",4,Full-time,849000.0,926000.0
+12.2,Frontend Developer,Master's,"FastAPI, Kubernetes, Machine Learning, SQL, TypeScript",5,Full-time,3230000.0,3896000.0
+9.7,Cloud Architect,PhD,"AWS, Kubernetes, TensorFlow",3,Full-time,3680000.0,4172000.0
+20.1,Data Scientist,Bachelor's,"AWS, Docker, FastAPI, Java, TensorFlow",5,Full-time,3913000.0,4985000.0
+17.2,Data Scientist,Bachelor's,"AWS, Java",2,Full-time,3765000.0,4321000.0
+19.9,Data Scientist,Master's,"AWS, Data Analysis, FastAPI, SQL, TensorFlow",5,Remote,4508000.0,6071000.0

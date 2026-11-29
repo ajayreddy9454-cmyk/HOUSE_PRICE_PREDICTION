@@ -1,0 +1,33 @@
+{
+  "source": "Synthetic Employee Salary Dataset (Development Sample)",
+  "is_synthetic": true,
+  "license": "MIT / Project Development Sample",
+  "total_records": 1225,
+  "cleaned_records": 1182,
+  "duplicates_removed": 25,
+  "invalid_salaries_removed": 18,
+  "missing_values_before": {
+    "experience": 18,
+    "job_role": 0,
+    "education": 15,
+    "skills": 0,
+    "skill_count": 0,
+    "employment_type": 12,
+    "previous_salary": 38,
+    "salary": 0
+  },
+  "columns": [
+    "experience",
+    "job_role",
+    "education",
+    "skills",
+    "skill_count",
+    "employment_type",
+    "previous_salary",
+    "salary"
+  ],
+  "salary_min_inr": 434000.0,
+  "salary_max_inr": 7326000.0,
+  "salary_mean_inr": 3134287.65,
+  "salary_median_inr": 3008500.0
+}
